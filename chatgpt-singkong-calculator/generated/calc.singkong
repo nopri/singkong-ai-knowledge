@@ -1,0 +1,213 @@
+reset()
+title("Calculator")
+
+var group_sep = ","
+var decimal_sep = "."
+var percent_fmt = "0.########"
+var result_fmt = "#,##0.####"
+
+var d = component("text", "", true)
+var s = 32
+var f = get(d, "font")
+set(f, 2, s)
+config(d, "font", f)
+config(d, "align", 2)
+
+var buttons = [
+    ["C", 0, 1, 1, "clear"],
+    ["+/-", 1, 1, 1, "sign"],
+    ["%", 2, 1, 1, "percent"],
+    ["/", 3, 1, 1, "operator"],
+
+    ["7", 0, 2, 1, "digit"],
+    ["8", 1, 2, 1, "digit"],
+    ["9", 2, 2, 1, "digit"],
+    ["*", 3, 2, 1, "operator"],
+
+    ["4", 0, 3, 1, "digit"],
+    ["5", 1, 3, 1, "digit"],
+    ["6", 2, 3, 1, "digit"],
+    ["-", 3, 3, 1, "operator"],
+
+    ["1", 0, 4, 1, "digit"],
+    ["2", 1, 4, 1, "digit"],
+    ["3", 2, 4, 1, "digit"],
+    ["+", 3, 4, 1, "operator"],
+
+    ["0", 0, 5, 2, "digit"],
+    [".", 2, 5, 1, "decimal"],
+    ["=", 3, 5, 1, "equals"]
+]
+
+var actions = {
+    "clear": fn(v) {
+        config(d, "contents", "")
+    },
+    "sign": fn(v) {
+        var expression = get(d, "contents")
+        var spaces = index(expression, " ")
+        var current = expression
+        var prefix = ""
+
+        if (!empty(spaces)) {
+            var pos = last(spaces)
+            var current = slice(expression, pos + 1, len(expression))
+            var prefix = slice(expression, 0, pos + 1)
+        }
+
+        if (!empty(current)) {
+            var minus = index(current, "-")
+
+            if (!empty(minus)) {
+                if (last(minus) == 0) {
+                    var current = slice(current, 1, len(current))
+                }
+            } else {
+                var current = "-" + current
+            }
+
+            var expression = prefix + current
+            config(d, "contents", expression)
+        }
+    },
+    "percent": fn(v) {
+        var expression = get(d, "contents")
+        var spaces = index(expression, " ")
+        var current = expression
+        var prefix = ""
+        var result = null
+        if (!empty(spaces)) {
+            var pos = last(spaces)
+            var current = slice(expression, pos + 1, len(expression))
+            var prefix = slice(expression, 0, pos + 1)
+
+            if (!empty(current)) {
+                var value = eval(current)
+                if (value != null) {
+                    var operator = slice(expression, pos - 1, pos)
+
+                    if (operator == "+" | operator == "-") {
+                        var base = slice(expression, 0, pos - 2)
+                        var base_value = eval(base)
+
+                        if (base_value != null) {
+                            var result = base_value * value / 100
+                        }
+                    } else {
+                        var result = value / 100
+                    }
+                }
+            }
+        } else {
+            if (!empty(current)) {
+                var value = eval(current)
+
+                if (value != null) {
+                    var result = value / 100
+                }
+            }
+        }
+
+        if (result != null) {
+            var formatted = number_group(
+                result, group_sep, decimal_sep, percent_fmt
+            ) 
+            config(d, "contents", prefix + formatted)
+        }
+    },
+    "operator": fn(v) {
+        var expression = get(d, "contents")
+        var spaces = index(expression, " ")
+
+        if (!empty(spaces)) {
+            var pos = last(spaces)
+            var current = slice(expression, pos + 1, len(expression))
+
+            if (empty(current)) {
+                var previous = slice(expression, pos - 1, pos)
+
+                if (v == "-") {
+                    var expression = expression + v + " "
+                } else {
+                    if (previous != "-") {
+                        var expression = slice(expression, 0, pos - 1) + v + " "
+                    }
+                }
+            } else {
+                var expression = expression + " " + v + " "
+            }
+        } else {
+            if (!empty(expression)) {
+                var expression = expression + " " + v + " "
+            }
+        }
+
+        config(d, "contents", expression)
+    },
+    "digit": fn(v) {
+        var expression = get(d, "contents")
+
+        if (expression == "Error") {
+            var expression = v
+        } else {
+            var expression = expression + v
+        }
+
+        config(d, "contents", expression)
+    },
+    "decimal": fn(v) {
+        var expression = get(d, "contents")
+        var spaces = index(expression, " ")
+        var current = expression
+
+        if (!empty(spaces)) {
+            var pos = last(spaces)
+            var current = slice(expression, pos + 1, len(expression))
+        }
+
+        if (!in(current, ".")) {
+            if (empty(current)) {
+                var expression = expression + "0"
+            }
+            
+            var expression = expression + v
+            config(d, "contents", expression)
+        }
+    },
+    "equals": fn(v) {
+        var expression = get(d, "contents")
+        
+        if (empty(trim(expression))) {
+            return null
+        }
+
+        var result = eval(expression)
+        if (result == null) {
+            config(d, "contents", "Error")
+        } else {
+            var formatted = number_group(
+                result, group_sep, decimal_sep, result_fmt
+            )
+            config(d, "contents", formatted)
+        }
+    }
+}
+
+var g = component("grid", "")
+grid_add(g, d, 0, 0, 4, 1, 1, 1, 3, 0)
+
+each(buttons, fn(e, i) {
+    var b = component("button", e[0])
+    var a = e[4]
+    event(b, fn() {
+        var f = actions[a]
+        if (is(f, "FUNCTION")) {
+            f(e[0])
+        }
+    })
+    grid_add(g, b, e[1], e[2], e[3], 1, 1, 1, 3, 1)
+})
+
+size(350, 400)
+add(g)
+show()
