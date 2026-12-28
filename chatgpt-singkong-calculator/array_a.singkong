@@ -1,0 +1,24 @@
+var a = 0
+var b = range(0, 4)
+each(range(0, 4), fn(e, i) {
+    if (e % 2 == 0) {
+        var a = a + 1
+    }
+})
+println("Even numbers in " + b + ": " + a) #0, incorrect;
+
+
+var a = [0]
+var b = range(0, 4)
+each(range(0, 4), fn(e, i) {
+    if (e % 2 == 0) {
+        set(a, 0, a[0]+1)
+    }
+})
+println("Even numbers in " + b + ": " + a[0]) #2, correct;
+
+#
+OUTPUT:
+Even numbers in [0, 1, 2, 3]: 0
+Even numbers in [0, 1, 2, 3]: 2
+;
