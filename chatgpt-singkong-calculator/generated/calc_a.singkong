@@ -1,0 +1,61 @@
+reset()
+
+var d = component("label", "0")
+
+var b1 = component("button", "C")
+var b2 = component("button", "+/-")
+var b3 = component("button", "%")
+var b4 = component("button", "/")
+
+var b5 = component("button", "7")
+var b6 = component("button", "8")
+var b7 = component("button", "9")
+var b8 = component("button", "*")
+
+var b9 = component("button", "4")
+var b10 = component("button", "5")
+var b11 = component("button", "6")
+var b12 = component("button", "-")
+
+var b13 = component("button", "1")
+var b14 = component("button", "2")
+var b15 = component("button", "3")
+var b16 = component("button", "+")
+
+var b17 = component("button", "0")
+var b18 = component("button", ".")
+var b19 = component("button", "=")
+
+var g = component("grid", "")
+
+grid_add(g, d, 0, 0, 4, 1, 1, 1, 1, 1)
+
+grid_add(g, b1, 0, 1, 1, 1, 1, 1, 1, 1)
+grid_add(g, b2, 1, 1, 1, 1, 1, 1, 1, 1)
+grid_add(g, b3, 2, 1, 1, 1, 1, 1, 1, 1)
+grid_add(g, b4, 3, 1, 1, 1, 1, 1, 1, 1)
+
+grid_add(g, b5, 0, 2, 1, 1, 1, 1, 1, 1)
+grid_add(g, b6, 1, 2, 1, 1, 1, 1, 1, 1)
+grid_add(g, b7, 2, 2, 1, 1, 1, 1, 1, 1)
+grid_add(g, b8, 3, 2, 1, 1, 1, 1, 1, 1)
+
+grid_add(g, b9, 0, 3, 1, 1, 1, 1, 1, 1)
+grid_add(g, b10, 1, 3, 1, 1, 1, 1, 1, 1)
+grid_add(g, b11, 2, 3, 1, 1, 1, 1, 1, 1)
+grid_add(g, b12, 3, 3, 1, 1, 1, 1, 1, 1)
+
+grid_add(g, b13, 0, 4, 1, 1, 1, 1, 1, 1)
+grid_add(g, b14, 1, 4, 1, 1, 1, 1, 1, 1)
+grid_add(g, b15, 2, 4, 1, 1, 1, 1, 1, 1)
+grid_add(g, b16, 3, 4, 1, 1, 1, 1, 1, 1)
+
+grid_add(g, b17, 0, 5, 2, 1, 1, 1, 1, 1)
+grid_add(g, b18, 2, 5, 1, 1, 1, 1, 1, 1)
+grid_add(g, b19, 3, 5, 1, 1, 1, 1, 1, 1)
+
+size(350, 400)
+
+add(g)
+
+show()
