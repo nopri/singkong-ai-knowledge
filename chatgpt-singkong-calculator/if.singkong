@@ -1,0 +1,35 @@
+var a = "Hello"
+if (a == "Hello") {
+    println("[IF] a = Hello")
+}
+
+var a = "World"
+if (a == "Hello") {
+    println("[MULTIPLE IF] a = Hello")
+}
+if (a == "World") {
+    println("[MULTIPLE IF] a = World")
+}
+
+var a = "Hello"
+if (a == "Hello") {
+    println("[IF ELSE] a = Hello")
+} else {
+    if (a == "World") {
+        println("[IF ELSE] a = World")
+    }
+}
+
+var m = {
+    "Hello": "a = Hello",
+    "World": "a = World"
+}
+println("HASH " + m[a])
+
+#
+OUTPUT:
+[IF] a = Hello
+[MULTIPLE IF] a = World
+[IF ELSE] a = Hello
+HASH a = Hello
+;

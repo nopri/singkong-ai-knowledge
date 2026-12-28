@@ -1,0 +1,2543 @@
+BUILT-IN FUNCTION: _E
+built-in function: _e, _pi: constant values (NUMBER): e (base of the natural logarithms), pi (ratio of the circumference of a circle to its diameter).
+arguments: 
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: _PI
+built-in function: _e, _pi: constant values (NUMBER): e (base of the natural logarithms), pi (ratio of the circumference of a circle to its diameter).
+arguments: 
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ABS
+built-in function: abs: returns absolute value (NUMBER) or absolute path (STRING, file)
+arguments: 1: NUMBER or STRING
+return value: NUMBER, STRING, or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ACOS
+built-in function: sin, cos, tan, asin, acos, atan: trigonometric functions (degrees).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ADD
+built-in function: add, add_e, add_n, add_s, add_w: adds a COMPONENT or an ARRAY of COMPONENT to specific region (center, east, north, south, west) of frame. Existing components in that region will be removed, prior to addition.
+arguments: 1: COMPONENT or ARRAY (of COMPONENT)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ADD_E
+built-in function: add, add_e, add_n, add_s, add_w: adds a COMPONENT or an ARRAY of COMPONENT to specific region (center, east, north, south, west) of frame. Existing components in that region will be removed, prior to addition.
+arguments: 1: COMPONENT or ARRAY (of COMPONENT)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ADD_N
+built-in function: add, add_e, add_n, add_s, add_w: adds a COMPONENT or an ARRAY of COMPONENT to specific region (center, east, north, south, west) of frame. Existing components in that region will be removed, prior to addition.
+arguments: 1: COMPONENT or ARRAY (of COMPONENT)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ADD_S
+built-in function: add, add_e, add_n, add_s, add_w: adds a COMPONENT or an ARRAY of COMPONENT to specific region (center, east, north, south, west) of frame. Existing components in that region will be removed, prior to addition.
+arguments: 1: COMPONENT or ARRAY (of COMPONENT)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ADD_W
+built-in function: add, add_e, add_n, add_s, add_w: adds a COMPONENT or an ARRAY of COMPONENT to specific region (center, east, north, south, west) of frame. Existing components in that region will be removed, prior to addition.
+arguments: 1: COMPONENT or ARRAY (of COMPONENT)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: APPEND
+built-in function: append: adds contents to a text file
+arguments: 2: STRING (filename) and <any type> (contents, string representation)
+return value: BOOLEAN (false: writing failed)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ARGUMENTS
+built-in function: arguments: returns a list of command line arguments (as ARRAY of STRING) passed to Singkong program
+arguments: 
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ARRAY
+built-in function: array: converts HASH or STRING to ARRAY
+arguments: 1: HASH or STRING
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ARRAY_EQUALS
+built-in function: array_equals: compares an ARRAY with another ARRAY (the same elements, not necessarily in the same order).
+arguments: 2: ARRAY and ARRAY
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ARRAY_EXTEND
+built-in function: array_extend: extends an ARRAY.
+arguments: 2: ARRAY and ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ARRAY_EXTEND_ALL
+built-in function: array_extend_all: extends all elements of an ARRAY.
+arguments: 1: ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ARRAY_NUMBER
+built-in function: array_number: returns (ARRAY of) only NUMBER elements in an ARRAY
+arguments: 1: ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ARRAY_STRING
+built-in function: array_string: returns (ARRAY of) STRING representation of all elements in an ARRAY
+arguments: 1: ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ASIN
+built-in function: sin, cos, tan, asin, acos, atan: trigonometric functions (degrees).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ATAN
+built-in function: sin, cos, tan, asin, acos, atan: trigonometric functions (degrees).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: AVERAGE
+built-in function: average: returns average of elements of an ARRAY (of NUMBER)
+arguments: 1: ARRAY
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BASE32_DECODE
+built-in function: base32_encode, base32_decode: encodes to or decodes from Base32 STRING.
+arguments: 1: STRING
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BASE32_ENCODE
+built-in function: base32_encode, base32_decode: encodes to or decodes from Base32 STRING.
+arguments: 1: STRING
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BASE64_DECODE
+built-in function: base64_encode, base64_decode: encodes to or decodes from Base64 STRING
+arguments: 1: STRING
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BASE64_ENCODE
+built-in function: base64_encode, base64_decode: encodes to or decodes from Base64 STRING
+arguments: 1: STRING
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BEEP
+built-in function: beep: plays a beep sound.
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BOOLEAN_XOR
+built-in function: boolean_xor: BOOLEAN XOR.
+arguments: 2: BOOLEAN and BOOLEAN
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BUILTINS
+built-in function: builtins: returns a list of built-in functions
+arguments: 
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BUTTON_IMAGE
+built-in function: button_image: sets button's icons.
+arguments: 4: COMPONENT (button), COMPONENT (image), COMPONENT (image, pressed), COMPONENT (image, disabled)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BYTE_TO_UNSIGNED
+built-in function: byte_to_unsigned: converts a signed byte (NUMBER) to an unsigned byte (NUMBER).
+arguments: 1: NUMBER
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BYTES_TO_UNSIGNED
+built-in function: bytes_to_unsigned: combines two byte values (NUMBER, automatically converted to unsigned byte values) into a 16-bit value (NUMBER, unsigned).
+arguments: 2: NUMBER and NUMBER
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BYTES_TO_UNSIGNED24
+built-in function: bytes_to_unsigned24: combines three byte values (NUMBER, automatically converted to unsigned byte values) into a 24-bit value (NUMBER, unsigned).
+arguments: 3: NUMBER, NUMBER and NUMBER
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: BYTES_TO_UNSIGNED32
+built-in function: bytes_to_unsigned32: combines four byte values (NUMBER, automatically converted to unsigned byte values) into a 32-bit value (NUMBER, unsigned).
+arguments: 4: NUMBER, NUMBER, NUMBER and NUMBER
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CALL
+built-in function: call: calls static Java method and returns the return value. Java class name must be found in class path. Called method must be static method named: singkong and this method must require a String[][] and return a String, a String[], or a String[][]. Please refer to Singkong documentation for calling Java method.
+arguments: 2: STRING (Java class name) and <any type>
+return value: STRING, ARRAY (of STRING), ARRAY (of ARRAY (of STRING)), or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CALL_INFO
+built-in function: call_info: returns static Java method information, if provided. Java class name must be found in class path. Called method must be static method named: singkong_info, without parameter, and return a String. Please refer to Singkong documentation for calling Java method.
+arguments: 1: STRING (Java class name)
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CBRT
+built-in function: exp, log, log10, sqrt, cbrt: exp (natural exponential function), log (natural logarithm), log10 (base 10 logarithm), sqrt (square root), cbrt (cube root).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CENTER
+built-in function: left, center, right: returns left, center, or right justify of a STRING, with optional padding character
+arguments: 2: <any type> and NUMBER
+optional arguments: 3: STRING (padding character)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CGI_CONTENTS
+built-in function: cgi_contents: outputs items in an ARRAY (as STRING)
+arguments: 1: ARRAY
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CGI_GET
+built-in function: cgi_get: returns QUERY_STRING (x-www-form-urlencoded) from HTTP GET request, as HASH (decoded keys/values)
+arguments: 
+return value: HASH
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CGI_HEADER
+built-in function: cgi_header: outputs CGI headers. If no argument is passed, Content-Type: text/html will be printed to standard output.
+arguments: 
+optional arguments: 1: HASH
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CGI_POST
+built-in function: cgi_post: returns body (x-www-form-urlencoded; max length up to HTTP server variable CONTENT_LENGTH, if set) of HTTP POST request, as HASH (decoded keys/values)
+arguments: 
+optional arguments: 1: STRING (charset supported by Java, for example: US-ASCII, ISO-8859-1, UTF-8, UTF-16BE, UTF-16LE, UTF-16)
+return value: HASH
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CGI_POST_HASH
+built-in function: cgi_post_hash: returns body (x-www-form-urlencoded STRING of HASH; max length up to HTTP server variable CONTENT_LENGTH, if set) of HTTP POST request, as HASH (decoded keys (in strings)/values)
+arguments: 
+optional arguments: 1: STRING (charset supported by Java, for example: US-ASCII, ISO-8859-1, UTF-8, UTF-16BE, UTF-16LE, UTF-16)
+return value: HASH
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CGI_PRINT
+built-in function: cgi_print, cgi_text: outputs a Content-Type: text/html (or text/plain, for cgi_text) header, a STRING (or a STRING representation), and then exits.
+arguments: 1: <any type>
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CGI_TEXT
+built-in function: cgi_print, cgi_text: outputs a Content-Type: text/html (or text/plain, for cgi_text) header, a STRING (or a STRING representation), and then exits.
+arguments: 1: <any type>
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CHR
+built-in function: chr: returns a STRING of one character from ordinal NUMBER.
+arguments: 1: NUMBER
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CLEAR
+built-in function: clear: removes all COMPONENTs from frame
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CLIPBOARD_GET
+built-in function: clipboard_get: returns clipboard contents.
+arguments: 
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CLIPBOARD_SET
+built-in function: clipboard_set: sets clipboard contents.
+arguments: 1: <any type>
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CLOSING
+built-in function: closing: enables or disables frame closing confirmation
+arguments: 2: STRING (message, empty=disable) and STRING (title)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: COLOR_CHOOSER
+built-in function: color_chooser: shows a color chooser dialog, optionally with a title
+arguments: 
+optional arguments: 1: <any type>
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: COMPONENT
+built-in function: component: creates a GUI component
+arguments: 2: STRING (component type: barchart, button, checkbox, combobox, date, draw, edit, grid, image, label, mask, panel, password, piechart, progress, radio, tab, table, text, view) and STRING (component name; initial label/text if applicable; table: comma-separated string column names; combobox: comma-separated string initial items; date: format pattern, please refer to Singkong documentation)
+optional arguments: 3: BOOLEAN (true: read-only edit, password, table, or text; default: false)
+return value: COMPONENT
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: COMPONENT_INFO
+built-in function: component_info: returns x (screen), y (screen), x, y, width, height, name, and read-only information of a GUI component.
+arguments: 1: COMPONENT
+return value: ARRAY (x (screen), y (screen), x, y, width, height, name, read-only) or NULL (error, component is not showing on the screen)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: COMPONENT_TYPE
+built-in function: component_type: returns type of a GUI component
+arguments: 1: COMPONENT
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: COMPONENTS
+built-in function: components: returns all supported GUI components
+arguments: 
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CONFIG
+built-in function: config: configures a COMPONENT. Non-applicable configuration will be ignored -- no errors will be returned. Valid keys: border (all supported components, STRING (title)), enabled (all components, BOOLEAN), visible (all components, BOOLEAN), focus (all components, BOOLEAN), foreground/background (all components, STRING (color name or RGB value)), font (all components, ARRAY [STRING (font name), NUMBER (0=plain, 1=bold, 2=italic, 3=bold and italic), NUMBER (size)]), text (label of button/checkbox/label/progress/radio, selected item of combobox, title of barchart/piechart, STRING), active (checkbox/radio BOOLEAN, progress BOOLEAN (indeterminate), combobox/tab/table NUMBER (selected index), button NUMBER (mnemonic index), text NUMBER (column, applicable in grid)), contents (contents of edit/mask/password/text/view STRING, file of image STRING, ARRAY of ARRAY (table), ARRAY (of STRING, or of [STRING, STRING], combobox), DATE/STRING (date), NUMBER (progress/spin), ARRAY of ARRAY (of [NUMBER (value), STRING (label), STRING (color name or RGB value)], barchart/piechart)), margin (button ARRAY of NUMBER [top, left, bottom, right] applicable in grid, table ARRAY of NUMBER [horizontal, vertical]), align (button/label/mask/password/text, horizontal alignment, NUMBER(0=left, 1=center, 2=right, 3=leading, 4=trailing)), border_painted (button, BOOLEAN).
+arguments: 3: COMPONENT, STRING (key), and <any type> (value)
+optional arguments: 4: BOOLEAN (default: false, key: contents, type of value: STRING, type of COMPONENT is one of: edit/image/password/text/view; read /resource/<value> in interpreter file)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CONFIRM
+built-in function: confirm: shows a confirmation dialog, optionally with a title (GUI/text)
+arguments: 
+optional arguments: 1, 2: <any type>
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: COPY
+built-in function: copy: copies a file.
+arguments: 2: STRING (filename) and STRING (destination filename)
+return value: BOOLEAN (false: failed)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: COPY_RESOURCE
+built-in function: copy_resource: reads from /resource/<file> in interpreter file, and writes to a file.
+arguments: 2: STRING (resource name, /resource/<file>) and STRING (target filename)
+return value: BOOLEAN (false: failed)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: COS
+built-in function: sin, cos, tan, asin, acos, atan: trigonometric functions (degrees).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: COSH
+built-in function: sinh, cosh, tanh: hyperbolic functions.
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: COUNT
+built-in function: count: returns count of specific element in an ARRAY or a STRING
+arguments: 2: (ARRAY or STRING) and <any type>
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CR
+built-in function: newline, lf, cr, crlf, quote, tab, separator: returns special character (newline: system-dependent newline), or (lf: line feed), or (cr: carriage return), or (crlf: carriage return and line feed), or (quote: "), or (tab: tab character), or (separator: system-dependent file separator)
+arguments: 
+optional arguments: 1: NUMBER (number of returned characters, default is 1)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CRLF
+built-in function: newline, lf, cr, crlf, quote, tab, separator: returns special character (newline: system-dependent newline), or (lf: line feed), or (cr: carriage return), or (crlf: carriage return and line feed), or (quote: "), or (tab: tab character), or (separator: system-dependent file separator)
+arguments: 
+optional arguments: 1: NUMBER (number of returned characters, default is 1)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CUSTOM_DIALOG
+built-in function: custom_dialog: shows custom modal/modeless panel or grid dialog (without default buttons).
+arguments: 6: COMPONENT (panel or grid), STRING (title), NUMBER (width), NUMBER (height), BOOLEAN (modal), ARRAY (to add dialog index; for closing the dialog)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CUSTOM_DIALOG_CLOSE
+built-in function: custom_dialog_close: closes a custom dialog.
+arguments: 1: NUMBER (index)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: CWD
+built-in function: info, user, cwd, userhome: returns system information (as HASH), current user (as STRING), current working directory (as STRING), or home directory (as STRING).
+arguments: 
+return value: HASH or STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DATABASE
+built-in function: database: connects to a database system. Please refer to Singkong documentation for database application development.
+arguments: 4: STRING (database driver, Java class name found in class path), STRING (database URL), STRING (user), and STRING (password)
+return value: DATABASE or NULL (error or not connected)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DATABASE_CONNECTED
+built-in function: database_connected: returns whether a DATABASE is connected
+arguments: 1: DATABASE
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DATABASE_METADATA
+built-in function: database_metadata: returns database metadata.
+arguments: 1: DATABASE
+return value: HASH or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DATE
+built-in function: date, datetime: converts STRING or ARRAY ([year, month, day] or [year, month, day, hour, minute, second]) to DATE. Returns current date or current datetime if the conversion failed (unless default value is specified) or NULL if allowed.
+arguments: 1: STRING or ARRAY
+optional arguments: 2: DATE (default value if the conversion failed), 3: BOOLEAN (default: false; if true: returns NULL on error)
+return value: DATE or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DATETIME
+built-in function: date, datetime: converts STRING or ARRAY ([year, month, day] or [year, month, day, hour, minute, second]) to DATE. Returns current date or current datetime if the conversion failed (unless default value is specified) or NULL if allowed.
+arguments: 1: STRING or ARRAY
+optional arguments: 2: DATE (default value if the conversion failed), 3: BOOLEAN (default: false; if true: returns NULL on error)
+return value: DATE or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DAY
+built-in function: second, minute, hour, day, month, year: adds or subtracts specific amount of time
+arguments: 2: DATE and NUMBER
+return value: DATE
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DAYS_OF_MONTH
+built-in function: days_of_month: returns days of month.
+arguments: 2: NUMBER (integer, year) and NUMBER (integer, month)
+return value: ARRAY (of ARRAY [date, day of week (1=Sunday)])
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DELAY
+built-in function: delay: sleeps for the specified number of milliseconds
+arguments: 1: NUMBER
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DELETE
+built-in function: delete: deletes a file or an empty directory
+arguments: 1: STRING (filename)
+return value: BOOLEAN (false: failed)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DIFF
+built-in function: diff: returns the differences between two dates
+arguments: 3: DATE, DATE, and NUMBER (1=seconds, 2=minutes, 3=hours, 4=days, 5=years)
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DIR
+built-in function: dir: returns files in a directory as ARRAY (of STRING)
+arguments: 1: STRING
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DIRECTORY
+built-in function: directory: shows a directory chooser dialog (GUI/text)
+arguments: 
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DISABLED
+built-in function: disabled: (optionally adds and) returns an ARRAY of disabled built-in functions
+arguments: 
+optional arguments: 1: ARRAY (of additional BUILTIN to disable, empty=reset)
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DO
+built-in function: do: calls a function a number of times, optionally with arguments
+arguments: 2: NUMBER and (FUNCTION or BUILTIN)
+optional arguments: 3 or more: <any type>
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_ARC
+built-in function: draw_arc, fill_arc: draws or fills an arc.
+arguments: 7: COMPONENT (draw), NUMBER (x, integer), NUMBER (y, integer), NUMBER (width, integer), NUMBER (height, integer), NUMBER (start angle, integer), and NUMBER (arc angle, integer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_GET_PIXEL
+built-in function: draw_get_pixel: returns pixel (R, G, B) at specific position.
+arguments: 3: COMPONENT (draw), NUMBER (integer; x), and NUMBER (integer; y)
+return value: ARRAY (of NUMBER) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_LINE
+built-in function: draw_line: draws a line.
+arguments: 5: COMPONENT (draw), NUMBER (x1, integer), NUMBER (y1, integer), NUMBER (x2, integer), and NUMBER (y2, integer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_OVAL
+built-in function: draw_oval, fill_oval: draws or fills an oval.
+arguments: 5: COMPONENT (draw), NUMBER (x, integer), NUMBER (y, integer), NUMBER (width, integer), and NUMBER (height, integer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_POLYGON
+built-in function: draw_polygon, fill_polygon, draw_polyline: draws or fills a polygon (or a polyline).
+arguments: 3: COMPONENT (draw), ARRAY (of NUMBER, integer, x coordinates), and ARRAY (of NUMBER, integer, y coordinates)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_POLYLINE
+built-in function: draw_polygon, fill_polygon, draw_polyline: draws or fills a polygon (or a polyline).
+arguments: 3: COMPONENT (draw), ARRAY (of NUMBER, integer, x coordinates), and ARRAY (of NUMBER, integer, y coordinates)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_READ
+built-in function: draw_read: reads an image file, optionally from resource.
+arguments: 2: COMPONENT (draw) and STRING (filename)
+optional arguments: 3, 4, 5: BOOLEAN (if true, read /resource/<value> in interpreter file), NUMBER (x, integer), NUMBER (y, integer)
+return value: BOOLEAN or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_RECT
+built-in function: draw_rect, fill_rect: draws or fills a rectangle.
+arguments: 5: COMPONENT (draw), NUMBER (x, integer), NUMBER (y, integer), NUMBER (width, integer), and NUMBER (height, integer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_ROUND_RECT
+built-in function: draw_round_rect, fill_round_rect: draws or fills a round rectangle.
+arguments: 7: COMPONENT (draw), NUMBER (x, integer), NUMBER (y, integer), NUMBER (width, integer), NUMBER (height, integer), NUMBER (arc width, integer), and NUMBER (arc height, integer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_SET_PIXEL
+built-in function: draw_set_pixel: sets pixel (R, G, B) at specific position.
+arguments: 4: COMPONENT (draw), NUMBER (integer; x), NUMBER (integer; y), and ARRAY (of NUMBER, integer; R, G, B)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_STRING
+built-in function: draw_string: draws a string.
+arguments: 4: COMPONENT (draw), STRING, NUMBER (x, integer), and NUMBER (y, integer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_WIDTH
+built-in function: draw_width: sets drawing line width.
+arguments: 2: COMPONENT (draw) and NUMBER (width)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_WRITE_BMP
+built-in function: draw_write_bmp: writes an image file (bmp).
+arguments: 2: COMPONENT (draw) and STRING (filename)
+return value: BOOLEAN or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_WRITE_JPG
+built-in function: draw_write_jpg: writes an image file (jpg).
+arguments: 2: COMPONENT (draw) and STRING (filename)
+return value: BOOLEAN or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: DRAW_WRITE_PNG
+built-in function: draw_write_png: writes an image file (png).
+arguments: 2: COMPONENT (draw) and STRING (filename)
+return value: BOOLEAN or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EACH
+built-in function: each: for each element in an ARRAY, calls a function a number of times (with arguments). Specified function must accept two arguments: the element and index (zero based).
+arguments: 2: ARRAY and (FUNCTION or BUILTIN)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EMPTY
+built-in function: empty: returns whether STRING, HASH, or ARRAY is empty
+arguments: 1: STRING, HASH, or ARRAY
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ENDSWITH
+built-in function: endswith, startswith: returns whether a STRING starts or ends with another STRING
+arguments: 2: STRING and STRING
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ENV
+built-in function: env: returns system environment variables
+arguments: 
+return value: HASH
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EQUALS
+built-in function: equals: compares a string with another string, ignoring case
+arguments: 2: <any type> and <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EVAL
+built-in function: eval: evaluates STRING as Singkong program in current environment. All defined identifiers (including functions) will be imported into current environment. Important: please be careful with this function.
+arguments: 1: STRING (Singkong code)
+return value: <any type>
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EVENT
+built-in function: event: registers default event handler for a COMPONENT (button: pressed, combobox: selected item changed, checkbox: checked/unchecked, radio: selected/deselected, tab/table: selected item changed, date/edit/password/spin/text: contents changed). Registered FUNCTION will be called whenever the default event for specified COMPONENT should be handled. Please note that specified FUNCTION must require no arguments.
+arguments: 2: COMPONENT and FUNCTION
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EVENT_FOCUS
+built-in function: event_focus: registers focus event handler for a COMPONENT. Registered FUNCTION will be called whenever focus event for specified COMPONENT should be handled. Please note that specified FUNCTION must require one argument (an ARRAY [type (STRING: GAINED, LOST), x, y]).
+arguments: 2: COMPONENT and FUNCTION
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EVENT_FRAME
+built-in function: event_frame: registers event handler for frame. Registered FUNCTION will be called whenever event for frame should be handled. Please note that specified FUNCTION must require one argument (an ARRAY [type (STRING: ACTIVATED, CLOSED, DEACTIVATED, DEICONIFIED, GAINEDFOCUS, ICONIFIED, LOSTFOCUS, OPENED, STATECHANGED, RESIZED, MOVED), width, height, x, y]). To enable or disable frame closing confirmation, please use built-in function closing. 
+arguments: 1: FUNCTION
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EVENT_KEYBOARD_FRAME
+built-in function: event_keyboard_frame: registers keyboard event handler for frame. Registered FUNCTION will be called whenever keyboard event for frame should be handled. Please note that specified FUNCTION must require one argument (an ARRAY [type (STRING: TYPED, PRESSED, RELEASED), character (STRING, if applicable), code (NUMBER), key text, is action, modifiers text, key location (STRING: STANDARD, LEFT, RIGHT, NUMPAD, UNKNOWN), is alt down, is alt graph down, is control down, is meta down, is shift down]).
+arguments: 1: FUNCTION
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EVENT_MOUSE
+built-in function: event_mouse: registers mouse and mouse motion event handler for a COMPONENT. Registered FUNCTION will be called whenever mouse event for specified COMPONENT should be handled. Please note that specified FUNCTION must require one argument (an ARRAY [type (STRING: CLICKED, ENTERED, EXITED, PRESSED, RELEASED, MOVED, DRAGGED), x, y, click count]).
+arguments: 2: COMPONENT and FUNCTION
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EVENT_MOUSE_FRAME
+built-in function: event_mouse_frame: registers mouse and mouse motion event handler for frame. Registered FUNCTION will be called whenever mouse event for frame should be handled. Please note that specified FUNCTION must require one argument (an ARRAY [type (STRING: CLICKED, ENTERED, EXITED, PRESSED, RELEASED, MOVED, DRAGGED), x, y, click count]).
+arguments: 1: FUNCTION
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EXIT
+built-in function: exit: terminates running Singkong program, optionally with messages and a status code. This function accepts arbitrary number of arguments. Without argument or a NUMBER, default status code is 0. Non NUMBER arguments will be printed. First NUMBER argument will be used as status code (not printed). In interactive evaluation/editing mode, this function will not terminate the evaluator.
+arguments: 0 or more: <any type>
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EXP
+built-in function: exp, log, log10, sqrt, cbrt: exp (natural exponential function), log (natural logarithm), log10 (base 10 logarithm), sqrt (square root), cbrt (cube root).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EXTRACT
+built-in function: extract: extracts STRING based on regular expression pattern (STRING)
+arguments: 2: STRING and STRING (pattern)
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: EXTRACT_GROUP
+built-in function: extract_group: extracts STRING based on regular expression pattern (STRING) (group)
+arguments: 2: STRING and STRING (pattern)
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FACTOR
+built-in function: factor: returns all positive factors of a specified NUMBER (integer > 0).
+arguments: 1: NUMBER
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FACTORIAL
+built-in function: factorial: returns the factorial of a specified NUMBER (integer >= 0).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FILE_CONTENTS
+built-in function: file_contents: prints file contents to standard output.
+arguments: 1: STRING
+return value: BOOLEAN (false: failed)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FILL_ARC
+built-in function: draw_arc, fill_arc: draws or fills an arc.
+arguments: 7: COMPONENT (draw), NUMBER (x, integer), NUMBER (y, integer), NUMBER (width, integer), NUMBER (height, integer), NUMBER (start angle, integer), and NUMBER (arc angle, integer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FILL_OVAL
+built-in function: draw_oval, fill_oval: draws or fills an oval.
+arguments: 5: COMPONENT (draw), NUMBER (x, integer), NUMBER (y, integer), NUMBER (width, integer), and NUMBER (height, integer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FILL_POLYGON
+built-in function: draw_polygon, fill_polygon, draw_polyline: draws or fills a polygon (or a polyline).
+arguments: 3: COMPONENT (draw), ARRAY (of NUMBER, integer, x coordinates), and ARRAY (of NUMBER, integer, y coordinates)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FILL_RECT
+built-in function: draw_rect, fill_rect: draws or fills a rectangle.
+arguments: 5: COMPONENT (draw), NUMBER (x, integer), NUMBER (y, integer), NUMBER (width, integer), and NUMBER (height, integer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FILL_ROUND_RECT
+built-in function: draw_round_rect, fill_round_rect: draws or fills a round rectangle.
+arguments: 7: COMPONENT (draw), NUMBER (x, integer), NUMBER (y, integer), NUMBER (width, integer), NUMBER (height, integer), NUMBER (arc width, integer), and NUMBER (arc height, integer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FIRST
+built-in function: first: returns the first element of an ARRAY
+arguments: 1: ARRAY
+return value: <type of element in an ARRAY> or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FONTS
+built-in function: fonts: returns an ARRAY of available fonts (STRING)
+arguments: 
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FORMAT_DATE
+built-in function: format_date, format_datetime, format_time: returns a string representation of a date/datetime, with optional format
+arguments: 1: DATE
+optional arguments: 2: STRING (Java SimpleDateFormat pattern string)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FORMAT_DATE_LOCALE
+built-in function: format_date_locale: returns a STRING representation of a DATE, using a specified format pattern and language.
+arguments: 3: DATE, STRING (Java SimpleDateFormat pattern), and STRING (language code)
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FORMAT_DATETIME
+built-in function: format_date, format_datetime, format_time: returns a string representation of a date/datetime, with optional format
+arguments: 1: DATE
+optional arguments: 2: STRING (Java SimpleDateFormat pattern string)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FORMAT_DIFF
+built-in function: format_diff: returns a formatted string representation of differences between two dates
+arguments: 5: NUMBER (date differences in year), STRING (year string), STRING (month string), STRING (day string), and NUMBER (0=30.44 days in a month, 1=30, 2=31)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FORMAT_TIME
+built-in function: format_date, format_datetime, format_time: returns a string representation of a date/datetime, with optional format
+arguments: 1: DATE
+optional arguments: 2: STRING (Java SimpleDateFormat pattern string)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FRAME
+built-in function: frame: returns frame properties
+arguments: 
+return value: ARRAY (width, height, title, resizable, always on top, x, y) or NULL (error, frame is not showing on the screen)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FRAME_CLOSE
+built-in function: frame_close: closes frame.
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FRAME_IMAGE
+built-in function: frame_image: sets frame's icon.
+arguments: 1: COMPONENT (image)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FRAME_LOCATION
+built-in function: frame_location: moves frame to a new location or to the center of the screen.
+arguments: 
+optional arguments: 1, 2: NUMBER (x), NUMBER (y)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FRAME_MAX
+built-in function: frame_max, frame_min, frame_normal,: sets the state of the frame.
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FRAME_MIN
+built-in function: frame_max, frame_min, frame_normal,: sets the state of the frame.
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FRAME_NORMAL
+built-in function: frame_max, frame_min, frame_normal,: sets the state of the frame.
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FRAME_TOP
+built-in function: frame_top: changes always on top state (frame).
+arguments: 1: BOOLEAN
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FROM_BIN
+built-in function: from_hex, from_oct, from_bin: converts from hexadecimal, octal, or binary.
+arguments: 1: STRING
+return value: NUMBER (integer) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FROM_HEX
+built-in function: from_hex, from_oct, from_bin: converts from hexadecimal, octal, or binary.
+arguments: 1: STRING
+return value: NUMBER (integer) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: FROM_OCT
+built-in function: from_hex, from_oct, from_bin: converts from hexadecimal, octal, or binary.
+arguments: 1: STRING
+return value: NUMBER (integer) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: GET
+built-in function: get: returns a configuration of a COMPONENT. Non-applicable configuration will be ignored and NULL will be returned. Valid keys: border (all supported components, STRING (title)), enabled (all components, BOOLEAN), visible (all components, BOOLEAN), focus (all components, BOOLEAN), foreground/background (all components, STRING (color name or RGB value)), font (all components, ARRAY [STRING (font name), NUMBER (0=plain, 1=bold, 2=italic, 3=bold and italic), NUMBER (size)]), text (label of button/checkbox/label/progress/radio, selected item of combobox, STRING), active (checkbox/radio BOOLEAN, progress BOOLEAN (indeterminate), combobox/tab/table NUMBER, button NUMBER, text NUMBER), contents (contents of edit/mask/password/text/view STRING, file of image STRING, ARRAY of ARRAY (of STRING, table), ARRAY (of STRING, or of [STRING, STRING], combobox), DATE (date), NUMBER (progress/spin)), margin (button ARRAY of NUMBER [top, left, bottom, right], table ARRAY of NUMBER [horizontal, vertical]), align (button/label/mask/password/text, horizontal alignment, NUMBER(0=left, 1=center, 2=right, 3=leading, 4=trailing)), border_painted (button, BOOLEAN).
+arguments: 2: COMPONENT and STRING (key)
+return value: <any type>
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: GRID_ADD
+built-in function: grid_add: adds a COMPONENT to a grid, using grid based layout.
+arguments: 10: COMPONENT (grid), COMPONENT, NUMBER (gridx), NUMBER (gridy), NUMBER (gridwidth), NUMBER (gridheight), NUMBER (weightx), NUMBER (weighty), NUMBER (fill; 0=NONE default, 1=HORIZONTAL, 2=VERTICAL, 3=BOTH), NUMBER (anchor; 0=CENTER default, 1=LINE_START, 2=LINE_END).
+optional arguments: 11, 12, 13, 14: NUMBER (padding top), NUMBER (padding left), NUMBER (padding bottom), NUMBER (padding right)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: GRID_CLEAR
+built-in function: grid_clear: removes all COMPONENTs from a grid.
+arguments: 1: COMPONENT (grid)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: GRID_REMOVE
+built-in function: grid_remove: removes a COMPONENT from a grid.
+arguments: 2: COMPONENT (grid) and COMPONENT
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: GUI
+built-in function: gui: returns whether GUI is available
+arguments: 
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HASH
+built-in function: hash: returns hash code of a value
+arguments: 1: <any type>
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HELP
+built-in function: help: returns information of a BUILTIN or FUNCTION
+arguments: 1: BUILTIN or FUNCTION
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HIDE
+built-in function: show, hide: shows or hides frame
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HOUR
+built-in function: second, minute, hour, day, month, year: adds or subtracts specific amount of time
+arguments: 2: DATE and NUMBER
+return value: DATE
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HTML_ENCODE
+built-in function: html_encode: HTML-encodes a STRING for safe output in an HTML context.
+arguments: 1: STRING
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HTTP_DELETE
+built-in function: http_delete: makes HTTP DELETE request, returns the result as ARRAY (HASH, NUMBER, and STRING). Accept-Charset: UTF-8. Content-Type: application/x-www-form-urlencoded;charset=UTF-8. Body is not supported. Optional timeout and headers may be set. Please refer to Singkong documentation for simple HTTP client.
+arguments: 1: STRING (URL)
+optional arguments: 2, 3: NUMBER (timeout in milliseconds) and HASH (headers)
+return value: ARRAY (headers, response code, data) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HTTP_GET
+built-in function: http_get: makes HTTP GET request, returns the result as ARRAY (HASH, NUMBER, and STRING). Accept-Charset: UTF-8. Redirection from HTTP to HTTPS is supported. Only one redirect is followed (Location header)(optional). Supported redirects: 301, 302, 303. Optional timeout and headers may be set. Please refer to Singkong documentation for simple HTTP client.
+arguments: 1: STRING (URL)
+optional arguments: 2, 3, 4: NUMBER (timeout in milliseconds), HASH (headers), BOOLEAN (follow redirect once, default true)
+return value: ARRAY (headers, response code, data) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HTTP_GET_FILE
+built-in function: http_get_file: makes HTTP GET request, saves to file. Returns ARRAY (HASH, NUMBER, and STRING). Accept-Charset: UTF-8. Redirection from HTTP to HTTPS is supported. Only one redirect is followed (Location header)(optional). Supported redirects: 301, 302, 303. Optional timeout and headers may be set. Please refer to Singkong documentation for simple HTTP client.
+arguments: 2: STRING (URL) and STRING (filename)
+optional arguments: 3, 4, 5: NUMBER (timeout in milliseconds), HASH (headers), BOOLEAN (follow redirect once, default true)
+return value: ARRAY (headers, response code, data) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HTTP_HEAD
+built-in function: http_head: makes HTTP HEAD request, returns the result as ARRAY (HASH, NUMBER, and STRING). Accept-Charset: UTF-8. Redirection from HTTP to HTTPS is supported. Only one redirect is followed (Location header)(optional). Supported redirects: 301, 302, 303. Optional timeout and headers may be set. Please refer to Singkong documentation for simple HTTP client.
+arguments: 1: STRING (URL)
+optional arguments: 2, 3, 4: NUMBER (timeout in milliseconds), HASH (headers), BOOLEAN (follow redirect once, default true)
+return value: ARRAY (headers, response code, data) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HTTP_POST
+built-in function: http_post: makes HTTP POST request, returns the result as ARRAY (HASH, NUMBER, and STRING). Accept-Charset: UTF-8. Content-Type: application/x-www-form-urlencoded;charset=UTF-8. Body may be empty. Optional timeout and headers may be set. Please refer to Singkong documentation for simple HTTP client.
+arguments: 2: STRING (URL) and STRING (body)
+optional arguments: 3, 4: NUMBER (timeout in milliseconds) and HASH (headers)
+return value: ARRAY (headers, response code, data) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HTTP_POST_OVERRIDE
+built-in function: http_post_override: makes HTTP POST request, returns the result as ARRAY (HASH, NUMBER, and STRING). Accept-Charset: UTF-8. Content-Type: application/x-www-form-urlencoded;charset=UTF-8. Body may be empty. HTTP POST with X-HTTP-Method-Override. Optional timeout and headers may be set. Please refer to Singkong documentation for simple HTTP client.
+arguments: 3: STRING (URL), STRING (body), and STRING (method)
+optional arguments: 4, 5: NUMBER (timeout in milliseconds) and HASH (headers)
+return value: ARRAY (headers, response code, data) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HTTP_PUT
+built-in function: http_put: makes HTTP PUT request, returns the result as ARRAY (HASH, NUMBER, and STRING). Accept-Charset: UTF-8. Content-Type: application/x-www-form-urlencoded;charset=UTF-8. Body may be empty. Optional timeout and headers may be set. Please refer to Singkong documentation for simple HTTP client.
+arguments: 2: STRING (URL) and STRING (body)
+optional arguments: 3, 4: NUMBER (timeout in milliseconds) and HASH (headers)
+return value: ARRAY (headers, response code, data) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: HTTP_RESPONSE_OK
+built-in function: http_response_ok: returns the data of HTTP response (ARRAY (headers, response code, data)), only if the status code is 200. Please refer to Singkong documentation for simple HTTP client.
+arguments: 1: ARRAY (HASH, NUMBER, and STRING) or NULL
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IFNONE
+built-in function: ifnone: returns the specified value if the expression is false (BOOLEAN), zero (NUMBER), empty (ARRAY/HASH/STRING), or null (NULL). Otherwise, returns the expression.
+arguments: 2: <any> (expression) and <any> (specified value)
+return value: <any>
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IFNULL
+built-in function: ifnull: returns the specified value if the expression is NULL. Otherwise, returns the expression.
+arguments: 2: <any> (expression) and <any> (specified value)
+return value: <any>
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IN
+built-in function: in: returns whether an ARRAY or a STRING contains specific element
+arguments: 2: (ARRAY or STRING) and <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: INDEX
+built-in function: index: returns index of specific element in an ARRAY or a STRING
+arguments: 2: (ARRAY or STRING) and <any type>
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: INET_ADDRESS
+built-in function: inet_address: returns all IP addresses of the current machine.
+arguments: 
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: INET_ADDRESS_LOCAL
+built-in function: inet_address_local: returns IP address of local host.
+arguments: 
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: INFO
+built-in function: info, user, cwd, userhome: returns system information (as HASH), current user (as STRING), current working directory (as STRING), or home directory (as STRING).
+arguments: 
+return value: HASH or STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: INPUT
+built-in function: input: prompts for input, optionally with a title (GUI/text)
+arguments: 
+optional arguments: 1, 2: <any type>
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: INTEGER
+built-in function: integer: converts NUMBER to integer
+arguments: 1: NUMBER
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: INTEGER_GCD
+built-in function: integer_gcd: returns the greatest common divisor.
+arguments: 2: NUMBER (integer) and NUMBER (integer)
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: INTEGER_LCM
+built-in function: integer_lcm: returns the least common multiple.
+arguments: 2: NUMBER (integer) and NUMBER (integer)
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: INTERACTIVE
+built-in function: interactive: returns whether Singkong program is run in Singkong interactive evaluator/editor
+arguments: 
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: INTERPOLATE
+built-in function: interpolate: returns STRING (variable, written as {variable_name}) interpolation.
+arguments: 1: STRING
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IS
+built-in function: is: compares the type of an expression, an identifier, or a literal with a type (represented as STRING, case-insensitive comparison)
+arguments: 2: <any type> and STRING
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IS_ARRAY_AND_OF
+built-in function: is_array_and_of: returns whether is an ARRAY and each of its elements (expression, identifier, literal) is of specific type (represented as STRING, case-insensitive comparison).
+arguments: 2: <any> and STRING
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IS_ARRAY_AND_OF_LEN
+built-in function: is_array_and_of_len: returns whether is an ARRAY (with a specific length) and each of its elements (expression, identifier, literal) is of specific type (represented as STRING, case-insensitive comparison).
+arguments: 3: <any>, STRING, and NUMBER
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IS_ARRAY_LEN
+built-in function: is_array_len: returns whether is an ARRAY with a specific length.
+arguments: 2: <any> and NUMBER
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IS_ARRAY_OF
+built-in function: is_array_of: returns whether each elements (expression, identifier, literal) of an ARRAY is of specific type (represented as STRING, case-insensitive comparison).
+arguments: 2: ARRAY and STRING
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IS_ARRAY_OF_COMPONENT_OF
+built-in function: is_array_of_component_of: returns whether all elements (expression, identifier, literal) of an ARRAY (of COMPONENT) is of specific GUI COMPONENT type (represented as STRING, case-insensitive comparison).
+arguments: 2: ARRAY and STRING
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IS_LEAP_YEAR
+built-in function: is_leap_year: returns whether a NUMBER (year) is a leap year.
+arguments: 1: NUMBER
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IS_RECT_ARRAY
+built-in function: is_rect_array: returns whether an ARRAY is a Rectangular ARRAY (ARRAY whose each element is an ARRAY, and all elements have the same length).
+arguments: 1: ARRAY
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IS_RECT_ARRAY_OF
+built-in function: is_rect_array_of: returns whether an ARRAY is a Rectangular ARRAY (ARRAY whose each element is an ARRAY, and all elements have the same length) and each element is of specific type (represented as STRING, case-insensitive comparison).
+arguments: 2: ARRAY and STRING
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: IS_UPDATE_AVAILABLE
+built-in function: is_update_available: returns whether new version of Singkong interpreter is available
+arguments: 
+return value: NULL (error) or STRING (empty or version string)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ISALNUM
+built-in function: isalnum: returns whether all characters in a STRING are alphanumerics.
+arguments: 1: <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ISALNUMSPACE
+built-in function: isalnumspace: returns whether all characters in a STRING are alphanumerics and spaces.
+arguments: 1: <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ISALPHA
+built-in function: isalpha: returns whether all characters in a STRING are alphabetic.
+arguments: 1: <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ISDIGIT
+built-in function: isdigit: returns whether all characters in a STRING are digits.
+arguments: 1: <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ISEMAIL
+built-in function: isemail: returns whether a STRING is a valid email address.
+arguments: 1: <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ISLOWER
+built-in function: islower: returns whether all characters in a STRING are lowercase.
+arguments: 1: <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ISPRIME
+built-in function: isprime: returns whether a NUMBER is prime.
+arguments: 1: NUMBER
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ISUPPER
+built-in function: isupper: returns whether all characters in a STRING are uppercase.
+arguments: 1: <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: JOIN
+built-in function: join: returns concatenation of string representation of elements in an ARRAY, separated by a STRING
+arguments: 2: STRING (separator) and ARRAY
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: KEYS
+built-in function: keys, values: returns keys or values of a HASH
+arguments: 1: HASH
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: KEYWORDS
+built-in function: keywords: returns list of keywords in Singkong Programming Language
+arguments: 
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LAST
+built-in function: last: returns the last element of an ARRAY
+arguments: 1: ARRAY
+return value: <type of element in an ARRAY> or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LAST_ERROR
+built-in function: last_error: returns the last error message, if any. Note: only updated when a supported function fails. Currently supported functions: database, http_delete, http_get, http_get_file, http_head, http_post, http_post_override, http_put, query.
+arguments: 
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LEFT
+built-in function: left, center, right: returns left, center, or right justify of a STRING, with optional padding character
+arguments: 2: <any type> and NUMBER
+optional arguments: 3: STRING (padding character)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LEFT_SHIFT
+built-in function: left_shift, right_shift, unsigned_right_shift: Bit shift operation.
+arguments: 2: NUMBER (integer) and NUMBER (integer)
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LEN
+built-in function: len: returns the length of STRING, HASH, or ARRAY
+arguments: 1: STRING, HASH, or ARRAY
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LF
+built-in function: newline, lf, cr, crlf, quote, tab, separator: returns special character (newline: system-dependent newline), or (lf: line feed), or (cr: carriage return), or (crlf: carriage return and line feed), or (quote: "), or (tab: tab character), or (separator: system-dependent file separator)
+arguments: 
+optional arguments: 1: NUMBER (number of returned characters, default is 1)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LOAD
+built-in function: load: evaluates another Singkong program in current environment. All defined identifiers (including functions) will be imported into current environment.
+arguments: 1: STRING (filename of a Singkong program)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LOAD_FILE_OR_RESOURCE
+built-in function: load_file_or_resource: evaluates another Singkong program (from current working directory or (if failed), /resource/<value> in interpreter file) in current environment. All defined identifiers (including functions) will be imported into current environment.
+arguments: 1: STRING (filename of a Singkong program in current working directory or (if failed), in interpreter file (in /resource))
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LOAD_MODULE
+built-in function: load_module: evaluates Singkong module in current environment. All defined identifiers (including functions) will be imported into current environment.
+arguments: 1: STRING (module name, without .singkong suffix)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LOAD_RESOURCE
+built-in function: load_resource: evaluates another Singkong program (from /resource/<value> in interpreter file) in current environment. All defined identifiers (including functions) will be imported into current environment.
+arguments: 1: STRING (filename of a Singkong program in interpreter file, in /resource)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LOG
+built-in function: exp, log, log10, sqrt, cbrt: exp (natural exponential function), log (natural logarithm), log10 (base 10 logarithm), sqrt (square root), cbrt (cube root).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LOG10
+built-in function: exp, log, log10, sqrt, cbrt: exp (natural exponential function), log (natural logarithm), log10 (base 10 logarithm), sqrt (square root), cbrt (cube root).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LOGIN_DIALOG
+built-in function: login_dialog: shows simple login dialog
+arguments: 
+optional arguments: 1, 2, 3: <any type> (title, username, password label), 4: ARRAY (options, first element = label)
+return value: ARRAY ([] or [username, password] or [username, password, option])
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: LOWER
+built-in function: lower: converts to lower case
+arguments: 1: <any type>
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MAIN_RESOURCE
+built-in function: main_resource: returns whether main.singkong was loaded.
+arguments: 
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MATCHES
+built-in function: matches: returns whether a STRING matches the given regular expression (STRING) (whole STRING)
+arguments: 2: STRING and STRING
+return value: BOOLEAN or NULL (error, invalid syntax)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MAX
+built-in function: min, max: returns min or max value of an ARRAY (of NUMBER)
+arguments: 1: ARRAY
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MD5
+built-in function: md5, sha1, sha256, sha384, sha512: returns message digest or secure hash
+arguments: 1: <any type>
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MD5_FILE
+built-in function: md5_file, sha1_file, sha256_file, sha384_file, sha512_file: returns message digest or secure hash (file)
+arguments: 1: STRING (filename)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MENUBAR
+built-in function: menubar: sets the menu bar (ARRAY of [STRING (menu), NUMBER (mnemonic index), ARRAY of [] (separator) or [STRING (item), NUMBER (mnemonic index), BOOLEAN (is enabled), FUNCTION]]).
+arguments: 1: ARRAY
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MESSAGE
+built-in function: message: shows a message dialog, optionally with a title (GUI/text)
+arguments: 
+optional arguments: 1, 2: <any type>
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MIN
+built-in function: min, max: returns min or max value of an ARRAY (of NUMBER)
+arguments: 1: ARRAY
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MINUTE
+built-in function: second, minute, hour, day, month, year: adds or subtracts specific amount of time
+arguments: 2: DATE and NUMBER
+return value: DATE
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MKDIR
+built-in function: mkdir: creates a directory
+arguments: 1: STRING (directory name)
+return value: BOOLEAN (false: failed)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MODULES
+built-in function: modules: returns available Singkong modules.
+arguments: 
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: MONTH
+built-in function: second, minute, hour, day, month, year: adds or subtracts specific amount of time
+arguments: 2: DATE and NUMBER
+return value: DATE
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NEWLINE
+built-in function: newline, lf, cr, crlf, quote, tab, separator: returns special character (newline: system-dependent newline), or (lf: line feed), or (cr: carriage return), or (crlf: carriage return and line feed), or (quote: "), or (tab: tab character), or (separator: system-dependent file separator)
+arguments: 
+optional arguments: 1: NUMBER (number of returned characters, default is 1)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NONE
+built-in function: none: checks whether a value of the specified type represents false (BOOLEAN), zero (NUMBER), empty (ARRAY/HASH/STRING), or null (NULL) (returns true if so; otherwise, returns false).
+arguments: 1: <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NONE_AND
+built-in function: none_and: checks whether all values of the specified types represent false (BOOLEAN), zero (NUMBER), empty (ARRAY/HASH/STRING), or null (NULL) (returns true if so; otherwise, returns false).
+arguments: 0 or more: <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NONE_OR
+built-in function: none_or: checks whether at least one value of the specified types represents false (BOOLEAN), zero (NUMBER), empty (ARRAY/HASH/STRING), or null (NULL) (returns true if so; otherwise, returns false).
+arguments: 0 or more: <any type>
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NUMBER
+built-in function: number: converts (STRING or DATE) to NUMBER. Returns 0 if the conversion fails (unless default value is specified) or NULL if allowed.
+arguments: 1: STRING or DATE
+optional arguments: 2: NUMBER (default value if the conversion failed), 3: BOOLEAN (default: false; if true: returns NULL on error)
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NUMBER_AND
+built-in function: number_xor, number_or, number_and: Bitwise operation (XOR, OR, AND).
+arguments: 2: NUMBER (integer) and NUMBER (integer)
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NUMBER_BOOLEAN
+built-in function: number_boolean: returns 1 if true, 0 if false.
+arguments: 1: BOOLEAN
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NUMBER_DATE
+built-in function: number_date: converts a NUMBER (milliseconds) to a DATE.
+arguments: 1: NUMBER
+return value: DATE or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NUMBER_GROUP
+built-in function: number_group: returns STRING representation of NUMBER, grouped by separator characters (grouping/thousands separator (default: ,) and decimal sign (default: .)). Optional format pattern is supported.
+arguments: 3: NUMBER, STRING (grouping/thousands), and STRING (decimal sign)
+optional arguments: 4: STRING (Java DecimalFormat pattern string)
+return value: STRING (empty=error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NUMBER_NOT
+built-in function: number_not: Bitwise operation (NOT).
+arguments: 1: NUMBER (integer)
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NUMBER_OR
+built-in function: number_xor, number_or, number_and: Bitwise operation (XOR, OR, AND).
+arguments: 2: NUMBER (integer) and NUMBER (integer)
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NUMBER_SCALE
+built-in function: number_scale: sets Singkong NUMBER scale.
+arguments: 1: NUMBER (min: 1, max: 16)
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NUMBER_TO_BYTE
+built-in function: number_to_byte: converts NUMBER to NUMBER (byte).
+arguments: 1: NUMBER (integer)
+return value: NUMBER or NULL (error: use number_to_byte_array)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NUMBER_TO_BYTE_ARRAY
+built-in function: number_to_byte_array: converts NUMBER to ARRAY of NUMBER (byte).
+arguments: 1: NUMBER (integer)
+return value: ARRAY or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: NUMBER_XOR
+built-in function: number_xor, number_or, number_and: Bitwise operation (XOR, OR, AND).
+arguments: 2: NUMBER (integer) and NUMBER (integer)
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: OPEN
+built-in function: open: shows a file open dialog (GUI/text)
+arguments: 
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ORD
+built-in function: ord: returns a NUMBER (integer ordinal) from STRING (first character).
+arguments: 1: STRING
+return value: NUMBER or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PANEL_ADD
+built-in function: panel_add: adds a COMPONENT to a panel, using absolute positioning.
+arguments: 6: COMPONENT (panel), COMPONENT, NUMBER (x), NUMBER (y), NUMBER (width), NUMBER (height)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PANEL_CLEAR
+built-in function: panel_clear: removes all COMPONENTs from a panel.
+arguments: 1: COMPONENT (panel)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PANEL_DIALOG
+built-in function: panel_dialog: shows custom panel or grid dialog
+arguments: 4: COMPONENT (panel or grid), STRING (title), NUMBER (width), NUMBER (height)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PANEL_REMOVE
+built-in function: panel_remove: removes a COMPONENT from a panel.
+arguments: 2: COMPONENT (panel) and COMPONENT
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PARAM
+built-in function: param: returns number of parameters of a FUNCTION or number of required parameters of a BUILTIN
+arguments: 1: BUILTIN or FUNCTION
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PARSE_ARRAY
+built-in function: parse_array: converts STRING to ARRAY
+arguments: 1: STRING
+optional arguments: 2: BOOLEAN (returns NULL on error; default: true), 3: NUMBER (0 (default): eval expression; 1: parse only ARRAY, BOOLEAN, HASH (uses strings for keys), NULL, NUMBER, STRING, other types: STRING representation; 2: parse only ARRAY, BOOLEAN, HASH (keys must be strings), NULL, NUMBER, STRING, other types: returns NULL (or empty ARRAY)).
+return value: ARRAY or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PARSE_HASH
+built-in function: parse_hash: converts STRING to HASH
+arguments: 1: STRING
+optional arguments: 2: BOOLEAN (returns NULL on error; default: true), 3: NUMBER (0 (default): eval expression; 1: uses strings for keys, parse only ARRAY, BOOLEAN, HASH, NULL, NUMBER, STRING, other types: STRING representation; 2: parse only ARRAY, BOOLEAN, HASH (keys must be strings), NULL, NUMBER, STRING, other types: returns NULL (or empty HASH)).
+return value: HASH or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PARSE_STRING
+built-in function: parse_string: parses STRING.
+arguments: 1: STRING
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PART
+built-in function: part: returns parts of a date as ARRAY (of NUMBER)
+arguments: 1: DATE
+return value: ARRAY ([year, month, day, hour, minute, second])
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PARTS
+built-in function: parts: returns parts of a date as STRING
+arguments: 1: DATE
+return value: STRING (yyyyMMddHHmmss)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PASSWORD
+built-in function: password: prompts for password input, optionally with a title (GUI:masked/text)
+arguments: 
+optional arguments: 1, 2: <any type>
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PLAY_SOUND
+built-in function: play_sound: plays sound, from file or /resource/<value> in interpreter file.
+arguments: 2: STRING (filename or /resource/<value>) and BOOLEAN (true: from resource)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: POP
+built-in function: pop: returns the elements, except the last one, of an ARRAY
+arguments: 1: ARRAY
+return value: ARRAY or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: POPUP_COMPONENT
+built-in function: popup_component: shows a popup window at a COMPONENT.
+arguments: 6: COMPONENT (panel or grid), COMPONENT, NUMBER (width), NUMBER (height), NUMBER (x, offset), NUMBER (y, offset)
+optional arguments: 7: BOOLEAN (modal popup; default: true)
+return value: NUMBER (index, >= 0)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: POPUP_HIDE
+built-in function: popup_hide: hides a popup.
+arguments: 1: NUMBER (index)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: POPUP_SHOW
+built-in function: popup_show: shows a popup window.
+arguments: 6: COMPONENT (panel or grid), NUMBER (width), NUMBER (height), NUMBER (x), NUMBER (y), BOOLEAN (x, y relative to frame)
+optional arguments: 7: BOOLEAN (modal popup; default: true)
+return value: NUMBER (index, >= 0)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PRIME_FACTOR
+built-in function: prime_factor: returns the prime factors of a specified NUMBER (integer > 0).
+arguments: 1: NUMBER
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PRINT
+built-in function: puts, print, println: writes to standard output, optionally with newline(s) (puts, println)
+arguments: 0 or more: <any type>
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PRINTER
+built-in function: printer: shows a print dialog to print ARRAY (of STRING)
+arguments: 4: ARRAY, NUMBER (font size), NUMBER (left), NUMBER (top)
+optional arguments: 5: STRING (font name)
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PRINTLN
+built-in function: puts, print, println: writes to standard output, optionally with newline(s) (puts, println)
+arguments: 0 or more: <any type>
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PROGRAM_EXT
+built-in function: program_ext: returns the executable filename extension for the current operating system.
+arguments: 
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PROPERTIES_READ
+built-in function: properties_read: reads properties file as HASH (keys and values are read as STRING)
+arguments: 1: STRING (filename)
+return value: HASH
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PROPERTIES_WRITE
+built-in function: properties_write: writes HASH to properties file (keys and values are written as STRING)
+arguments: 2: STRING (filename) and HASH
+return value: BOOLEAN (false: writing failed)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PUSH
+built-in function: push: pushes an element into an ARRAY
+arguments: 2: ARRAY and <any type>
+return value: ARRAY or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: PUTS
+built-in function: puts, print, println: writes to standard output, optionally with newline(s) (puts, println)
+arguments: 0 or more: <any type>
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: QUERY
+built-in function: query: run SQL queries. Each element in the specified ARRAY must be an ARRAY of two elements: STRING (SQL command and ARRAY of argument (BOOLEAN, DATE, NULL, NUMBER, STRING)). SQL queries are run in transaction, which will be committed if no errors occurred. For more information, please refer to Singkong documentation (on database application development).
+arguments: 2: DATABASE and ARRAY (of ARRAY)
+optional arguments: 3: BOOLEAN (include column labels and types in the result, default: false)
+return value: ARRAY of <any type> or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: QUOTE
+built-in function: newline, lf, cr, crlf, quote, tab, separator: returns special character (newline: system-dependent newline), or (lf: line feed), or (cr: carriage return), or (crlf: carriage return and line feed), or (quote: "), or (tab: tab character), or (separator: system-dependent file separator)
+arguments: 
+optional arguments: 1: NUMBER (number of returned characters, default is 1)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RADIO_GROUP
+built-in function: radio_group: creates a mutual-exclusion set of radio buttons
+arguments: 1: ARRAY (of COMPONENT radio)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RANDOM
+built-in function: random: returns random number (between 0 inclusive and 1 exclusive), random number between min and max (both inclusive), random element in ARRAY, random key in HASH
+arguments: 0, 1 (ARRAY or HASH), 2 (NUMBER and NUMBER)
+return value: <any type>
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RANDOM_BASE32
+built-in function: random_base32: returns random Base32-encoded STRING.
+arguments: 
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RANDOM_STRING
+built-in function: random_string: returns random STRING with min and max length (abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890!@#$%^&*()-_=+;:,.<>/?)
+arguments: 2: NUMBER (min) and NUMBER (max)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RANGE
+built-in function: range: returns an ARRAY (of NUMBER), from start (inclusive) to stop (exclusive) index, with optional step. If start > stop, step is treated as negative value. Default step is 1 or -1.
+arguments: 2: NUMBER and NUMBER
+optional arguments: 3: NUMBER (step)
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: READ
+built-in function: read: returns contents of a text file in STRING. Returns NULL on error.
+arguments: 1: STRING (filename)
+optional arguments: 2: BOOLEAN (if true, reads /resource/<value> in interpreter file)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: READ_BYTE
+built-in function: read_byte: returns contents of a file as an ARRAY of NUMBER (byte). Returns NULL on error.
+arguments: 1: STRING (filename)
+return value: ARRAY or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: READ_BYTE_UNSIGNED
+built-in function: read_byte_unsigned: returns contents of a file as an ARRAY of NUMBER (byte, unsigned). Returns NULL on error.
+arguments: 1: STRING (filename)
+return value: ARRAY or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RECT_ARRAY_SIZE
+built-in function: rect_array_size: returns the size of a Rectangular ARRAY (ARRAY whose each element is an ARRAY, and all elements have the same length).
+arguments: 1: ARRAY
+return value: ARRAY ([row, column]) or NULL (if not Rectangular ARRAY)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RECT_ARRAY_SIZE_OF
+built-in function: rect_array_size_of: returns the size of a Rectangular ARRAY (ARRAY whose each element is an ARRAY, and all elements have the same length) and each element is of specific type (represented as STRING, case-insensitive comparison).
+arguments: 2: ARRAY and STRING
+return value: ARRAY ([row, column]) or NULL (if not Rectangular ARRAY)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: REMOVE
+built-in function: remove, remove_e, remove_n, remove_s, remove_w: removes all COMPONENTs from specific region (center, east, north, south, west) of frame
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: REMOVE_E
+built-in function: remove, remove_e, remove_n, remove_s, remove_w: removes all COMPONENTs from specific region (center, east, north, south, west) of frame
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: REMOVE_N
+built-in function: remove, remove_e, remove_n, remove_s, remove_w: removes all COMPONENTs from specific region (center, east, north, south, west) of frame
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: REMOVE_S
+built-in function: remove, remove_e, remove_n, remove_s, remove_w: removes all COMPONENTs from specific region (center, east, north, south, west) of frame
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: REMOVE_W
+built-in function: remove, remove_e, remove_n, remove_s, remove_w: removes all COMPONENTs from specific region (center, east, north, south, west) of frame
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RENAME
+built-in function: rename: renames or moves a file or directory.
+arguments: 2: STRING (filename) and STRING (new filename)
+return value: BOOLEAN (false: failed)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: REPLACE
+built-in function: replace: replaces each substring of a string with another string
+arguments: 3: STRING, STRING, and STRING
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: REQUIRE
+built-in function: require: requires a Singkong version or later
+arguments: 1: NUMBER (version)
+optional arguments: 2: STRING (error message)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: REQUIRE_RUNTIME
+built-in function: require_runtime: requires a runtime version or later
+arguments: 1: NUMBER (version)
+optional arguments: 2: STRING (error message)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RESET
+built-in function: reset: removes all COMPONENTs from frame, resets frame title and size to default values, stops all timers, disables frame closing confirmation, resets status bar, resets menu bar, resets always on top state, hides all popups, closes all dialogs, resets the state to normal.
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RESIZABLE
+built-in function: resizable: sets whether frame is resizable.
+arguments: 1: BOOLEAN
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: REST
+built-in function: rest: returns the elements, starting from index 1, of an ARRAY
+arguments: 1: ARRAY
+return value: ARRAY or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: REVERSE
+built-in function: reverse: returns reversed ARRAY
+arguments: 1: ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RIGHT
+built-in function: left, center, right: returns left, center, or right justify of a STRING, with optional padding character
+arguments: 2: <any type> and NUMBER
+optional arguments: 3: STRING (padding character)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RIGHT_SHIFT
+built-in function: left_shift, right_shift, unsigned_right_shift: Bit shift operation.
+arguments: 2: NUMBER (integer) and NUMBER (integer)
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: ROUND
+built-in function: round: returns half up round of a NUMBER
+arguments: 1: NUMBER
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RUNTIME_COMMAND
+built-in function: runtime_command: returns runtime command information.
+arguments: 
+return value: HASH
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RUNTIME_PROGRAM
+built-in function: runtime_program: returns the path to the Java executable.
+arguments: 
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: RUNTIME_VERSION
+built-in function: runtime_version: returns runtime version.
+arguments: 
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SAVE
+built-in function: save: shows a file save dialog (GUI/text)
+arguments: 
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SCREEN
+built-in function: screen: returns the size of the screen
+arguments: 
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SECOND
+built-in function: second, minute, hour, day, month, year: adds or subtracts specific amount of time
+arguments: 2: DATE and NUMBER
+return value: DATE
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SEPARATOR
+built-in function: newline, lf, cr, crlf, quote, tab, separator: returns special character (newline: system-dependent newline), or (lf: line feed), or (cr: carriage return), or (crlf: carriage return and line feed), or (quote: "), or (tab: tab character), or (separator: system-dependent file separator)
+arguments: 
+optional arguments: 1: NUMBER (number of returned characters, default is 1)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SET
+built-in function: set: returns new STRING or ARRAY or HASH with modified index (STRING or ARRAY) or key value mapping (HASH)
+arguments: 3: (STRING, NUMBER, STRING) or (ARRAY, NUMBER, <any type>), or (HASH, <any type>, <any type>
+return value: STRING, ARRAY, HASH, or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SHA1
+built-in function: md5, sha1, sha256, sha384, sha512: returns message digest or secure hash
+arguments: 1: <any type>
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SHA1_FILE
+built-in function: md5_file, sha1_file, sha256_file, sha384_file, sha512_file: returns message digest or secure hash (file)
+arguments: 1: STRING (filename)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SHA256
+built-in function: md5, sha1, sha256, sha384, sha512: returns message digest or secure hash
+arguments: 1: <any type>
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SHA256_FILE
+built-in function: md5_file, sha1_file, sha256_file, sha384_file, sha512_file: returns message digest or secure hash (file)
+arguments: 1: STRING (filename)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SHA384
+built-in function: md5, sha1, sha256, sha384, sha512: returns message digest or secure hash
+arguments: 1: <any type>
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SHA384_FILE
+built-in function: md5_file, sha1_file, sha256_file, sha384_file, sha512_file: returns message digest or secure hash (file)
+arguments: 1: STRING (filename)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SHA512
+built-in function: md5, sha1, sha256, sha384, sha512: returns message digest or secure hash
+arguments: 1: <any type>
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SHA512_FILE
+built-in function: md5_file, sha1_file, sha256_file, sha384_file, sha512_file: returns message digest or secure hash (file)
+arguments: 1: STRING (filename)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SHOW
+built-in function: show, hide: shows or hides frame
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SHUFFLE
+built-in function: shuffle: returns shuffled ARRAY
+arguments: 1: ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SIN
+built-in function: sin, cos, tan, asin, acos, atan: trigonometric functions (degrees).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SINGKONG
+built-in function: singkong: returns Singkong information (as HASH)
+arguments: 
+return value: HASH
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SINGKONG_INTERPRETER
+built-in function: singkong_interpreter: returns Singkong interpreter name
+arguments: 
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SINH
+built-in function: sinh, cosh, tanh: hyperbolic functions.
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SIZE
+built-in function: size: sets frame size (width, height). Please note that this might not work on some system configuration and will be ignored.
+arguments: 2: NUMBER and NUMBER
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SLICE
+built-in function: slice: returns a slice of STRING or ARRAY, with specified start and stop index
+arguments: 3: (STRING or ARRAY), NUMBER, and NUMBER
+return value: STRING, ARRAY, or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SORT_ARRAY
+built-in function: sort_array, sort_boolean, sort_date, sort_hash, sort_number, sort_string: returns sorted ARRAY of (ARRAY (length), BOOLEAN, DATE (before/after), HASH (length), NUMBER (value), STRING (lexicographically)). All elements in the ARRAY must be of the same type.
+arguments: 1: ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SORT_BOOLEAN
+built-in function: sort_array, sort_boolean, sort_date, sort_hash, sort_number, sort_string: returns sorted ARRAY of (ARRAY (length), BOOLEAN, DATE (before/after), HASH (length), NUMBER (value), STRING (lexicographically)). All elements in the ARRAY must be of the same type.
+arguments: 1: ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SORT_DATE
+built-in function: sort_array, sort_boolean, sort_date, sort_hash, sort_number, sort_string: returns sorted ARRAY of (ARRAY (length), BOOLEAN, DATE (before/after), HASH (length), NUMBER (value), STRING (lexicographically)). All elements in the ARRAY must be of the same type.
+arguments: 1: ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SORT_HASH
+built-in function: sort_array, sort_boolean, sort_date, sort_hash, sort_number, sort_string: returns sorted ARRAY of (ARRAY (length), BOOLEAN, DATE (before/after), HASH (length), NUMBER (value), STRING (lexicographically)). All elements in the ARRAY must be of the same type.
+arguments: 1: ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SORT_NUMBER
+built-in function: sort_array, sort_boolean, sort_date, sort_hash, sort_number, sort_string: returns sorted ARRAY of (ARRAY (length), BOOLEAN, DATE (before/after), HASH (length), NUMBER (value), STRING (lexicographically)). All elements in the ARRAY must be of the same type.
+arguments: 1: ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SORT_STRING
+built-in function: sort_array, sort_boolean, sort_date, sort_hash, sort_number, sort_string: returns sorted ARRAY of (ARRAY (length), BOOLEAN, DATE (before/after), HASH (length), NUMBER (value), STRING (lexicographically)). All elements in the ARRAY must be of the same type.
+arguments: 1: ARRAY
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SPLIT
+built-in function: split: splits a string
+arguments: 2: STRING and STRING
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SQRT
+built-in function: exp, log, log10, sqrt, cbrt: exp (natural exponential function), log (natural logarithm), log10 (base 10 logarithm), sqrt (square root), cbrt (cube root).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: START
+built-in function: start: starts all timers
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: START_TIMER
+built-in function: start_timer: starts specific timer.
+arguments: 1: NUMBER (index)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: STARTSWITH
+built-in function: endswith, startswith: returns whether a STRING starts or ends with another STRING
+arguments: 2: STRING and STRING
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: STAT
+built-in function: stat: returns file information
+arguments: 1: STRING
+return value: HASH
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: STATUSBAR
+built-in function: statusbar: sets status bar text (or COMPONENT) and whether or not the text (or COMPONENT) is enabled, for specific section.
+arguments: 3: NUMBER (section, 0 to 7), STRING (text) or COMPONENT, and BOOLEAN (true: enabled)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: STDIN
+built-in function: stdin: returns STRING (from standard input, with optional max length and charset).
+arguments: 
+optional arguments: 2: NUMBER (optional max length, > 0) and STRING (charset supported by Java, for example: US-ASCII, ISO-8859-1, UTF-8, UTF-16BE, UTF-16LE, UTF-16)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: STOP
+built-in function: stop: stops all timers
+arguments: 
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: STOP_TIMER
+built-in function: stop_timer: stops specific timer.
+arguments: 1: NUMBER (index)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: STRING
+built-in function: string: returns string representation
+arguments: 1: <any type>
+optional arguments: 2: BOOLEAN (default: false; if true and type is HASH: uses strings for keys, returns double-quoted strings for types other than ARRAY, BOOLEAN, HASH, NULL, NUMBER.)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: STRING_FROM_BYTE_ARRAY
+built-in function: string_from_byte_array: converts ARRAY of NUMBER (byte) to STRING.
+arguments: 1: ARRAY of NUMBER (byte)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: STRING_TO_BYTE_ARRAY
+built-in function: string_to_byte_array: converts STRING to ARRAY of NUMBER (byte).
+arguments: 1: STRING
+return value: ARRAY or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SUM
+built-in function: sum: returns sum of elements of an ARRAY (of NUMBER)
+arguments: 1: ARRAY
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: SYSTEM
+built-in function: system: runs a command (ARRAY of STRING; program and its arguments) and returns an ARRAY with 0 (error) or 3 elements (output stream, error stream, exit value)
+arguments: 1: ARRAY
+optional arguments: 2: BOOLEAN (true: wait, if necessary)
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TAB
+built-in function: newline, lf, cr, crlf, quote, tab, separator: returns special character (newline: system-dependent newline), or (lf: line feed), or (cr: carriage return), or (crlf: carriage return and line feed), or (quote: "), or (tab: tab character), or (separator: system-dependent file separator)
+arguments: 
+optional arguments: 1: NUMBER (number of returned characters, default is 1)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TAB_ADD
+built-in function: tab_add: adds a COMPONENT (panel or grid) to a tab.
+arguments: 2: COMPONENT (tab) and COMPONENT (panel or grid)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TAB_CLEAR
+built-in function: tab_clear: removes all COMPONENTs from a tab.
+arguments: 1: COMPONENT (tab)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TAB_REMOVE
+built-in function: tab_remove: removes a COMPONENT (panel or grid) from a tab.
+arguments: 2: COMPONENT (tab) and COMPONENT (panel or grid)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_ADD
+built-in function: table_add: adds rows (ARRAY of ARRAY) to a table (COMPONENT)
+arguments: 2: COMPONENT and ARRAY (of ARRAY)
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_BOTTOM
+built-in function: table_left, table_right, table_center, table_top, table_bottom, table_middle: sets the alignment of table column
+arguments: 2: COMPONENT and NUMBER (column index)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_CENTER
+built-in function: table_left, table_right, table_center, table_top, table_bottom, table_middle: sets the alignment of table column
+arguments: 2: COMPONENT and NUMBER (column index)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_COLUMN
+built-in function: table_column: sets column width of a table (COMPONENT).
+arguments: 2: COMPONENT and ARRAY (of NUMBER, must equal to column count; empty: proportionately resize columns)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_COLUMN_COUNT
+built-in function: table_column_count: returns column count of a table (COMPONENT)
+arguments: 1: COMPONENT (table)
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_COLUMN_INFO
+built-in function: table_column_info: returns table (COMPONENT) column information [name, horizontal alignment, vertical alignment].
+arguments: 1: COMPONENT (table)
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_COLUMN_NAME
+built-in function: table_column_name: returns column name of a table (COMPONENT)
+arguments: 2: COMPONENT (table) and NUMBER (column number, starting from 0)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_GET_VALUE
+built-in function: table_get_value: returns value at specified row and column of a table (COMPONENT)
+arguments: 3: COMPONENT (table), NUMBER (row number, starting from 0), and NUMBER (column number, starting from 0)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_LEFT
+built-in function: table_left, table_right, table_center, table_top, table_bottom, table_middle: sets the alignment of table column
+arguments: 2: COMPONENT and NUMBER (column index)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_MIDDLE
+built-in function: table_left, table_right, table_center, table_top, table_bottom, table_middle: sets the alignment of table column
+arguments: 2: COMPONENT and NUMBER (column index)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_PRINT
+built-in function: table_print: prints a table (COMPONENT).
+arguments: 3: COMPONENT, <any type> (header), and <any type> (footer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_REMOVE
+built-in function: table_remove: removes a row (NUMBER) from a table (COMPONENT)
+arguments: 2: COMPONENT and NUMBER (row number, starting from 0)
+return value: BOOLEAN
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_RIGHT
+built-in function: table_left, table_right, table_center, table_top, table_bottom, table_middle: sets the alignment of table column
+arguments: 2: COMPONENT and NUMBER (column index)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_ROW_COUNT
+built-in function: table_row_count: returns row count of a table (COMPONENT)
+arguments: 1: COMPONENT (table)
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_SCROLL
+built-in function: table_scroll: scrolls table (COMPONENT) to specified row number.
+arguments: 2: COMPONENT and NUMBER (row number, starting from 0)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_SET_COLOR
+built-in function: table_set_color: sets color at specified row and column of a table (COMPONENT)
+arguments: 5: COMPONENT (table), STRING (foreground, empty string=not set), STRING (background, empty string=not set), NUMBER (row number, starting from 0, -1=all rows), and NUMBER (column number, starting from 0)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_SET_RENDERER
+built-in function: table_set_renderer: sets renderer COMPONENT at specified row and column of a table (COMPONENT)
+arguments: 4: COMPONENT (table), COMPONENT (renderer), NUMBER (row number, starting from 0), and NUMBER (column number, starting from 0)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_SET_ROW_HEIGHT
+built-in function: table_set_row_height: sets row height of a table (COMPONENT)
+arguments: 2: COMPONENT (table), NUMBER (row height, > 0)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_SET_VALUE
+built-in function: table_set_value: sets value at specified row and column of a table (COMPONENT)
+arguments: 4: COMPONENT (table), STRING (value), NUMBER (row number, starting from 0), and NUMBER (column number, starting from 0)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TABLE_TOP
+built-in function: table_left, table_right, table_center, table_top, table_bottom, table_middle: sets the alignment of table column
+arguments: 2: COMPONENT and NUMBER (column index)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TAN
+built-in function: sin, cos, tan, asin, acos, atan: trigonometric functions (degrees).
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TANH
+built-in function: sinh, cosh, tanh: hyperbolic functions.
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TEMP_FILE
+built-in function: temp_file: creates temporary file, with optional prefix and suffix.
+arguments: 
+optional arguments: 2: <any type> (prefix) and <any type> (suffix)
+return value: STRING (filename) or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TEMPLATE
+built-in function: template: template engine (identifier and expression, written as $code$).
+arguments: 1: STRING
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: THREAD
+built-in function: thread: creates and starts a new thread, optionally with intrinsic lock.
+arguments: 1: FUNCTION
+optional arguments: 2: <any> (intrinsic lock)
+return value: NUMBER (thread id)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: THREAD_ALIVE
+built-in function: thread_alive: tests if a thread is alive.
+arguments: 1: NUMBER (thread id)
+return value: BOOLEAN or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: THREAD_JOIN
+built-in function: thread_join: waits for a thread to finish.
+arguments: 1: NUMBER (thread id)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TIMER
+built-in function: timer: calls a FUNCTION every specified delay (in milliseconds)
+arguments: 2: NUMBER and FUNCTION
+return value: NUMBER (index)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TIMER_RUNNING
+built-in function: timer_running: returns whether specific timer is running.
+arguments: 1: NUMBER (index)
+return value: BOOLEAN or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TITLE
+built-in function: title: sets frame title
+arguments: 1: <any type>
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TO_BIN
+built-in function: to_hex, to_oct, to_bin: converts to hexadecimal, octal, or binary.
+arguments: 1: NUMBER (integer)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TO_DEGREES
+built-in function: to_degrees, to_radians: degrees radians conversion functions.
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TO_HEX
+built-in function: to_hex, to_oct, to_bin: converts to hexadecimal, octal, or binary.
+arguments: 1: NUMBER (integer)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TO_OCT
+built-in function: to_hex, to_oct, to_bin: converts to hexadecimal, octal, or binary.
+arguments: 1: NUMBER (integer)
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TO_RADIANS
+built-in function: to_degrees, to_radians: degrees radians conversion functions.
+arguments: 1: NUMBER
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TOTP_GENERATE
+built-in function: totp_generate: generates a Time-based One-Time Password (TOTP) STRING.
+arguments: 1: STRING (secret)
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TRIM
+built-in function: trim: returns a string with any leading and trailing whitespace removed
+arguments: 1: <any type>
+optional arguments: 2: BOOLEAN (if true, also replaces any consecutive sequence of internal whitespace characters with a single space)
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TYPE
+built-in function: type: returns the type of an expression, identifier, literal
+arguments: 1: <any type>
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: TYPES
+built-in function: types: returns all supported types as an ARRAY (of STRING)
+arguments: 
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UDP_CLOSE
+built-in function: udp_close: closes the specified datagram socket.
+arguments: 1: UDP
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UDP_RECEIVE
+built-in function: udp_receive: receives a datagram packet (blocks until a datagram is received). Buffer size is 2048 bytes.
+arguments: 1: UDP
+return value: ARRAY [data (STRING), data (ARRAY), IP Address (STRING), Hostname (STRING), port (NUMBER)] or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UDP_SEND
+built-in function: udp_send: sends a datagram packet. Buffer size is 2048 bytes.
+arguments: 4: UDP, STRING (data), STRING (address), and NUMBER (port, integer)
+return value: BOOLEAN (true) or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UDP_SEND_BYTE_ARRAY
+built-in function: udp_send_byte_array: sends a datagram packet (in ARRAY of NUMBER (byte)). Buffer size is 2048 bytes.
+arguments: 4: UDP, ARRAY (data, ARRAY of NUMBER (byte)), STRING (address), and NUMBER (port, integer)
+return value: BOOLEAN (true) or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UDP_SET_TIMEOUT
+built-in function: udp_set_timeout: enables/disables timeout, in milliseconds (0=infinite).
+arguments: 2: UDP and NUMBER
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UDP_SOCKET
+built-in function: udp_socket: creates a datagram socket (binds it to any available port).
+arguments: 
+return value: UDP or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UDP_SOCKET_PORT
+built-in function: udp_socket_port: creates a datagram socket (binds it to the specified port).
+arguments: 1: NUMBER (port, integer)
+return value: UDP or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UNSIGNED24_TO_BYTE_ARRAY
+built-in function: unsigned24_to_byte_array: converts a 24-bit value into three byte values (most significant byte to least significant byte).
+arguments: 1: NUMBER (integer)
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UNSIGNED32_TO_BYTE_ARRAY
+built-in function: unsigned32_to_byte_array: converts a 32-bit value into four byte values (most significant byte to least significant byte).
+arguments: 1: NUMBER (integer)
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UNSIGNED_RIGHT_SHIFT
+built-in function: left_shift, right_shift, unsigned_right_shift: Bit shift operation.
+arguments: 2: NUMBER (integer) and NUMBER (integer)
+return value: NUMBER or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UNSIGNED_TO_BYTE
+built-in function: unsigned_to_byte: converts an unsigned byte (NUMBER) to a signed byte (NUMBER).
+arguments: 1: NUMBER
+return value: NUMBER
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UNSIGNED_TO_BYTE_ARRAY
+built-in function: unsigned_to_byte_array: converts a 16-bit value into two byte values (most significant byte, least significant byte).
+arguments: 1: NUMBER (integer)
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UPPER
+built-in function: upper: converts to upper case, optionally only first character
+arguments: 1: <any type>
+optional arguments: 2: BOOLEAN
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: URL_DECODE
+built-in function: url_encode, url_decode: encodes to or decodes from application/x-www-form-urlencoded STRING
+arguments: 1: STRING
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: URL_ENCODE
+built-in function: url_encode, url_decode: encodes to or decodes from application/x-www-form-urlencoded STRING
+arguments: 1: STRING
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: USER
+built-in function: info, user, cwd, userhome: returns system information (as HASH), current user (as STRING), current working directory (as STRING), or home directory (as STRING).
+arguments: 
+return value: HASH or STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: USERHOME
+built-in function: info, user, cwd, userhome: returns system information (as HASH), current user (as STRING), current working directory (as STRING), or home directory (as STRING).
+arguments: 
+return value: HASH or STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UTF16
+built-in function: utf16: returns UTF-16 representation.
+arguments: 1: STRING (hexadecimal)
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: UUID
+built-in function: uuid: generates a UUID (universally unique identifier). If no argument is passed, generates a pseudo randomly generated UUID. If optional name is passed, generates named based UUID.
+arguments: 
+optional arguments: 1: STRING (name)
+return value: STRING (empty=error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: VALUES
+built-in function: keys, values: returns keys or values of a HASH
+arguments: 1: HASH
+return value: ARRAY
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: VARIABLES
+built-in function: variables: returns global variables.
+arguments: 
+return value: HASH
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: WAIT
+built-in function: wait: displays please wait message (label) and calls FUNCTION or BUILTIN in another thread. Please note that Singkong is not thread safe.
+arguments: 2: COMPONENT (label) and (FUNCTION or BUILTIN)
+optional arguments: 3 or more: <any type>
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: WORDS_EN
+built-in function: words_en, words_id: returns number to words in English (words_en) or Bahasa Indonesia (words_id) (max. 15 digits number as STRING)
+arguments: 1: STRING
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: WORDS_ID
+built-in function: words_en, words_id: returns number to words in English (words_en) or Bahasa Indonesia (words_id) (max. 15 digits number as STRING)
+arguments: 1: STRING
+return value: STRING
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: WRITE
+built-in function: write: writes a text file (overwrite)
+arguments: 2: STRING (filename) and <any type> (contents, string representation)
+return value: BOOLEAN (false: writing failed)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: WRITE_BYTE
+built-in function: write_byte: writes a file (overwrite; ARRAY of NUMBER (byte)).
+arguments: 2: STRING (filename) and ARRAY
+return value: BOOLEAN (false: writing failed) or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_BASE64_CONTENTS
+built-in function: x_base64_contents: [minimum Java version: 8] decodes STRING using Base64 encoding scheme and prints decoded contents to standard output.
+arguments: 1: STRING
+return value: BOOLEAN (false: failed)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_BASE64_DECODE
+built-in function: x_base64_encode, x_base64_decode: [minimum Java version: 8] encodes to or decodes from Base64 STRING
+arguments: 1: STRING
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_BASE64_DECODE_FILE
+built-in function: x_base64_decode_file: [minimum Java version: 8] decodes STRING using Base64 encoding scheme and saves to file.
+arguments: 2: STRING (filename) and STRING (encoded)
+return value: BOOLEAN (true) or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_BASE64_ENCODE
+built-in function: x_base64_encode, x_base64_decode: [minimum Java version: 8] encodes to or decodes from Base64 STRING
+arguments: 1: STRING
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_BASE64_ENCODE_FILE
+built-in function: x_base64_encode_file: [minimum Java version: 8] encodes file using Base64 encoding scheme.
+arguments: 1: STRING (filename)
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_BASE64_MD5
+built-in function: x_base64_md5, x_base64_sha1, x_base64_sha256, x_base64_sha384, x_base64_sha512: [minimum Java version: 8] returns base64-encoded of message digest or secure hash
+arguments: 1: <any type>
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_BASE64_SHA1
+built-in function: x_base64_md5, x_base64_sha1, x_base64_sha256, x_base64_sha384, x_base64_sha512: [minimum Java version: 8] returns base64-encoded of message digest or secure hash
+arguments: 1: <any type>
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_BASE64_SHA256
+built-in function: x_base64_md5, x_base64_sha1, x_base64_sha256, x_base64_sha384, x_base64_sha512: [minimum Java version: 8] returns base64-encoded of message digest or secure hash
+arguments: 1: <any type>
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_BASE64_SHA384
+built-in function: x_base64_md5, x_base64_sha1, x_base64_sha256, x_base64_sha384, x_base64_sha512: [minimum Java version: 8] returns base64-encoded of message digest or secure hash
+arguments: 1: <any type>
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_BASE64_SHA512
+built-in function: x_base64_md5, x_base64_sha1, x_base64_sha256, x_base64_sha384, x_base64_sha512: [minimum Java version: 8] returns base64-encoded of message digest or secure hash
+arguments: 1: <any type>
+return value: STRING or NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_EDIT_PRINT
+built-in function: x_edit_print: [minimum Java version: 6] prints an edit (COMPONENT).
+arguments: 3: COMPONENT, <any type> (header), and <any type> (footer)
+return value: NULL
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_HTML_DATA_BASE64
+built-in function: x_html_data_base64: [minimum Java version: 8] encodes a file using Base64 encoding scheme and returns a data URL (with the specified MIME type) for use in HTML.
+arguments: 2: STRING (filename) and STRING (MIME type)
+return value: STRING or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_QRCODE
+built-in function: x_qrcode: [minimum Java version: 7] generates QR Code and saves to a PNG image file.
+arguments: 2: STRING (filename) and STRING (text)
+return value: STRING (filename) or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_QRCODE_BASE64
+built-in function: x_qrcode_base64: [minimum Java version: 8] generates QR Code and returns a Base64-encoded STRING.
+arguments: 1: STRING (text)
+return value: STRING (Base64-encoded STRING) or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: X_QRCODE_DATA_BASE64
+built-in function: x_qrcode_data_base64: [minimum Java version: 8] generates QR Code and returns a Base64-encoded data URL for use in HTML.
+arguments: 1: STRING (text)
+return value: STRING (Base64-encoded data URL) or NULL (error)
+
+------------------------------------------------------------
+BUILT-IN FUNCTION: YEAR
+built-in function: second, minute, hour, day, month, year: adds or subtracts specific amount of time
+arguments: 2: DATE and NUMBER
+return value: DATE
+
+------------------------------------------------------------

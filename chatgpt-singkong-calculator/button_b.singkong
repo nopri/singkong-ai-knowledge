@@ -1,0 +1,40 @@
+reset()
+var buttons = [
+    ["C", 0, 1, 1, "clear"],
+    ["+/-", 1, 1, 1, "plus"],
+    ["%", 2, 1, 1, "percent"],
+    ["/", 3, 1, 1, "div"]
+]
+var actions = {
+    "clear": fn(v) {
+        message("clear " + v)
+    },
+    "plus": fn(v) {
+        message("plus " + v)
+    },
+    "percent": fn(v) {
+        message("percent " + v)
+    },
+    "div": fn(v) {
+        message("div " + v)
+    },
+}
+
+var g = component("grid", "")
+
+each(buttons, fn(e, i) {
+    var b = component("button", e[0])
+    var a = e[4]
+    event(b, fn() {
+        var f = actions[a]
+        if(is(f, "FUNCTION")) {
+            f(e[0])
+        }
+    })
+    grid_add(g, b, e[1], e[2], e[3], 1, 1, 1, 1, 1)
+})
+
+size(350, 400)
+add(g)
+show()
+ 

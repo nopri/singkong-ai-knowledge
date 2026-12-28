@@ -1,0 +1,23 @@
+var temporary = []
+var temporary_f = []
+each(modules(), fn(e, i) {
+    load_module(e)
+    each(keys(variables()), fn(ee, i) {
+        if (!startswith(ee, "TEMPORARY")) {
+            var t = [e, ee] 
+            if (!in(temporary_f, ee)) {
+                temporary + t
+                temporary_f + ee
+            }
+        }
+    })
+})
+var f = "builtin-modules.txt"
+var r = []
+each(temporary, fn(e, i) {
+    r + ("BUILT-IN FUNCTION IN MODULE: " + e[0] + ": " + e[1])
+    r + (eval(e[1]))
+    r + ("-" * 60)
+})
+var c = join(newline(), r)
+println(write(f, c))

@@ -1,0 +1,10 @@
+var f = "builtin-functions.txt"
+var b = builtins()
+var r = []
+each(b, fn(e, i) {
+    r + ("BUILT-IN FUNCTION: " + e)
+    r + eval(e)
+    r + ("-" * 60)
+})
+var c = join(newline(), r)
+println(write(f, c))

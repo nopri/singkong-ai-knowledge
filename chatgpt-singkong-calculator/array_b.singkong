@@ -1,0 +1,84 @@
+#
+longer
+;
+var a = range(0, 4)
+print("[MANUAL] Odds numbers removed from: " + a + ": ")
+each(a, fn(e, i) {
+    if (e % 2 == 1) {
+        set(a, i, null) 
+    }
+})
+var b = []
+each(a, fn(e, i) {
+    if (e != null) {
+        b + e
+    }
+})
+println(b)
+
+#
+shorter, use new array
+;
+load_module("util")
+var a = range(0, 4)
+print("[NEW ARRAY] Odds numbers removed from: " + a + ": ")
+each(array_extend(a, []), fn(e, i) {
+    if (e % 2 == 1) {
+        a - e
+    }
+})
+println(a)
+
+#
+using repeat
+;
+var a = range(0, 4)
+print("[REPEAT] Odds numbers removed from: " + a + ": ")
+var b = []
+var i = 0
+repeat {
+    var e = a[i]
+    if (e % 2 == 0) {
+        b + e
+    }
+    var i = i + 1
+    if (i >= len(a)) {
+        return null
+    }
+}
+println(b)
+
+
+#
+shorter, copying array
+;
+load_module("util")
+var a = range(0, 4)
+print("[ARRAY COPY] Odds numbers removed from: " + a + ": ")
+each(array_copy(a), fn(e, i) {
+    if (e % 2 == 1) {
+        a - e
+    }
+})
+println(a)
+
+#
+doesn't work
+;
+var a = range(0, 4)
+print("[IN PLACE, ERROR] Odds numbers removed from: " + a + ": ")
+each(a, fn(e, i) {
+    if (e % 2 == 1) {
+        a - e
+    }
+})
+println(a)
+
+#
+OUTPUT:
+[MANUAL] Odds numbers removed from: [0, 1, 2, 3]: [0, 2]
+[NEW ARRAY] Odds numbers removed from: [0, 1, 2, 3]: [0, 2]
+[REPEAT] Odds numbers removed from: [0, 1, 2, 3]: [0, 2]
+[ARRAY COPY] Odds numbers removed from: [0, 1, 2, 3]: [0, 2]
+[IN PLACE, ERROR] Odds numbers removed from: [0, 1, 2, 3]: Error evaluating code
+;

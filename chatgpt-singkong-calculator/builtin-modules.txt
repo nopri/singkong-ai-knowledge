@@ -1,0 +1,1097 @@
+BUILT-IN FUNCTION IN MODULE: csv: CSV_FROM_STRING
+[documentation string] [csv] function: csv_from_string: returns ARRAY from CSV STRING (with separator).
+arguments: 2: STRING (separator) and STRING (CSV)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: csv: CSV_FROM_STRING_DEFAULT
+[documentation string] [csv] function: csv_from_string_default: returns ARRAY from CSV STRING (separator:,).
+arguments: 1: STRING (CSV)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: csv: CSV_FUNCTIONS
+[documentation string] [csv] function: csv_functions: applies FUNCTION or BUILTIN for each element in each CSV row.
+arguments: 2: ARRAY and ARRAY (of FUNCTION or BUILTIN)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: csv: CSV_TO_STRING
+[documentation string] [csv] function: csv_to_string: returns CSV STRING from ARRAY (with separator).
+arguments: 2: STRING (separator) and ARRAY
+return value: STRING
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: csv: CSV_TO_STRING_DEFAULT
+[documentation string] [csv] function: csv_to_string_default: returns CSV STRING from ARRAY (separator:,).
+arguments: 1: ARRAY
+return value: STRING
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: date_util: DAY_OF_WEEK
+[documentation string] [date_util] function: day_of_week: returns day of week of the specified DATE.
+arguments: 1: DATE
+return value: NUMBER (day of week (1=Sunday)) or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: date_util: DAY_OF_WEEK_DATA
+[documentation string] [date_util] function: day_of_week_data: returns [specified DATE, specified DATE as STRING, day of week of specified DATE (1=Sunday), NUMBER of days to previous specified day of week, NUMBER of days to next specified day of week, DATE of previous specified day of week, DATE of next specified day of week, STRING of previous specified day of week, STRING of next specified day of week, ARRAY of DATE (date range between previous to next specified day of week), ARRAY of STRING (date range between previous to next specified day of week)] relative to the specified DATE.
+arguments: 2: DATE and NUMBER (day of week (1=Sunday))
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: date_util: DAY_OF_WEEK_DATA_NOW
+[documentation string] [date_util] function: day_of_week_data_now: returns [current DATE, current DATE as STRING, day of week of current DATE (1=Sunday), NUMBER of days to previous specified day of week, NUMBER of days to next specified day of week, DATE of previous specified day of week, DATE of next specified day of week, STRING of previous specified day of week, STRING of next specified day of week, ARRAY of DATE (date range between previous to next specified day of week), ARRAY of STRING (date range between previous to next specified day of week)] relative to current date.
+arguments: 1: NUMBER (day of week (1=Sunday))
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: date_util: DAY_OF_WEEK_NOW
+[documentation string] [date_util] function: day_of_week_now: returns day of week of current date.
+arguments:
+return value: NUMBER (day of week (1=Sunday)) or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: CREATE_FIELD_FROM_ARRAY
+[documentation string] [db_util] function: create_field_from_array: creates table field name and type from ARRAY.
+arguments: 1: ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CONNECT
+[documentation string] [db_util] function: db_connect: returns connected database.
+arguments: 4: STRING (name), STRING (database URL, prepended with jdbc:<database>:), STRING (user), and STRING (password)
+return value: DATABASE or NULL (not connected)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CONNECT_EMBED
+[documentation string] [db_util] function: db_connect_embed: returns connected embedded database (create, if not exists).
+arguments: 1: STRING (name)
+return value: DATABASE or NULL (not connected)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CONNECT_EMBED_
+[documentation string] [db_util] function: db_connect_embed_: returns connected embedded database.
+arguments: 2: STRING (name) and BOOLEAN (create, if not exists)
+return value: DATABASE or NULL (not connected)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CONNECT_EMBED_USER
+[documentation string] [db_util] function: db_connect_embed_user: returns connected embedded database (in home directory; create, if not exists).
+arguments: 1: STRING (name)
+return value: DATABASE or NULL (not connected)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CREATE_TABLE
+[documentation string] [db_util] function: db_create_table: creates a database table.
+arguments: 4: DATABASE, STRING (database name), STRING (table name), and ARRAY (of ARRAY (of STRING: name, type))
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CREATE_TABLE_
+[documentation string] [db_util] function: db_create_table_: [query] creates a database table.
+arguments: 4: DATABASE, STRING (database name), STRING (table name), and ARRAY (of ARRAY (of STRING: name, type))
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CREATE_TABLE_DERBY
+[documentation string] [db_util] function: db_create_table_derby: creates a database table (Derby).
+arguments: 3: DATABASE, STRING (table name), and ARRAY (of ARRAY (of STRING: name, type))
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CREATE_TABLE_DERBY_
+[documentation string] [db_util] function: db_create_table_derby_: [query] creates a database table (Derby).
+arguments: 3: DATABASE, STRING (table name), and ARRAY (of ARRAY (of STRING: name, type))
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CREATE_TABLE_EMBED
+[documentation string] [db_util] function: db_create_table_embed: creates a database table (Derby, Embedded).
+arguments: 3: DATABASE, STRING (table name), and ARRAY (of ARRAY (of STRING: name, type))
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CREATE_TABLE_EMBED_
+[documentation string] [db_util] function: db_create_table_embed_: [query] creates a database table (Derby, Embedded).
+arguments: 3: DATABASE, STRING (table name), and ARRAY (of ARRAY (of STRING: name, type))
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CREATE_TABLE_POSTGRESQL
+[documentation string] [db_util] function: db_create_table_postgresql: creates a database table (PostgreSQL).
+arguments: 3: DATABASE, STRING (table name), and ARRAY (of ARRAY (of STRING: name, type))
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_CREATE_TABLE_POSTGRESQL_
+[documentation string] [db_util] function: db_create_table_postgresql_: [query] creates a database table (PostgreSQL).
+arguments: 3: DATABASE, STRING (table name), and ARRAY (of ARRAY (of STRING: name, type))
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_DELETE
+[documentation string] [db_util] function: db_delete: runs SQL delete query from specified table. 
+arguments: 3: DATABASE, STRING (table name), and ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)])
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_DELETE_
+[documentation string] [db_util] function: db_delete_: [query] runs SQL delete query from specified table. 
+arguments: 3: DATABASE, STRING (table name), and ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)])
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_DRIVER
+[documentation string] [db_util] function: db_driver: returns built-in database driver from name.
+arguments: 1: STRING (name)
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_INSERT
+[documentation string] [db_util] function: db_insert: runs SQL insert query into specified table. 
+arguments: 3: DATABASE, STRING (table name), and HASH (data, key: column, value: value)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_INSERT_
+[documentation string] [db_util] function: db_insert_: [query] runs SQL insert query into specified table. 
+arguments: 3: DATABASE, STRING (table name), and HASH (data, key: column, value: value)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_LAST
+[documentation string] [db_util] function: db_last: returns last insert id. 
+arguments: 2: DATABASE and STRING (SQL command)
+return value: NUMBER or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_LAST_DERBY
+[documentation string] [db_util] function: db_last_derby: calls IDENTITY_VAL_LOCAL function and returns the result (Derby). 
+arguments: 1: DATABASE
+return value: NUMBER or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_LAST_EMBED
+[documentation string] [db_util] function: db_last_embed: calls IDENTITY_VAL_LOCAL function and returns the result (Derby, Embedded). 
+arguments: 1: DATABASE
+return value: NUMBER or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_LAST_POSTGRESQL
+[documentation string] [db_util] function: db_last_derby: calls LASTVAL function and returns the result (PostgreSQL). 
+arguments: 1: DATABASE
+return value: NUMBER or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_QUERY_SIMPLE
+[documentation string] [db_util] function: db_query_simple: runs single, simple SQL query.
+arguments: 2: DATABASE and STRING (SQL command)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_QUERY_SINGLE
+[documentation string] [db_util] function: db_query_single: runs single SQL query (with argument). 
+arguments: 3: DATABASE, STRING (SQL command), and ARRAY (of argument (BOOLEAN, DATE, NULL, NUMBER, STRING))
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_RUN_QUERY
+[documentation string] [db_util] function: db_run_query: checks and runs SQL query.
+arguments: 2: DATABASE, ARRAY, and BOOLEAN
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_SELECT
+[documentation string] [db_util] function: db_select: runs SQL select query from specified table. 
+arguments: 5: DATABASE, STRING (table name), ARRAY (empty: all columns), ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)]), and STRING (additional clauses: order by, offset, fetch / limit, etc)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_SELECT_
+[documentation string] [db_util] function: db_select_: [query] runs SQL select query from specified table. 
+arguments: 5: DATABASE, STRING (table name), ARRAY (empty: all columns), ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)]), and STRING (additional clauses: order by, offset, fetch / limit, etc)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_SELECT_ALL
+[documentation string] [db_util] function: db_select_all: runs SQL select query from specified table (all columns, all rows). 
+arguments: 2: DATABASE and STRING (table name)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_SELECT_ALL_
+[documentation string] [db_util] function: db_select_all_: [query] runs SQL select query from specified table (all columns, all rows). 
+arguments: 2: DATABASE and STRING (table name)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_SELECT_DERBY
+[documentation string] [db_util] function: db_select_derby: runs SQL select query from specified table (Derby). 
+arguments: 7: DATABASE, STRING (table name), ARRAY (empty: all columns), ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)]), ARRAY (of STRING, order by), NUMBER (integer, offset), and NUMBER (integer, fetch)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_SELECT_DERBY_
+[documentation string] [db_util] function: db_select_derby_: [query] runs SQL select query from specified table (Derby). 
+arguments: 7: DATABASE, STRING (table name), ARRAY (empty: all columns), ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)]), ARRAY (of STRING, order by), NUMBER (integer, offset), and NUMBER (integer, fetch)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_SELECT_EMBED
+[documentation string] [db_util] function: db_select_embed: runs SQL select query from specified table (Derby, Embedded). 
+arguments: 7: DATABASE, STRING (table name), ARRAY (empty: all columns), ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)]), ARRAY (of STRING, order by), NUMBER (integer, offset), and NUMBER (integer, fetch)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_SELECT_EMBED_
+[documentation string] [db_util] function: db_select_embed_: [query] runs SQL select query from specified table (Derby, Embedded). 
+arguments: 7: DATABASE, STRING (table name), ARRAY (empty: all columns), ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)]), ARRAY (of STRING, order by), NUMBER (integer, offset), and NUMBER (integer, fetch)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_SELECT_POSTGRESQL
+[documentation string] [db_util] function: db_select_postgresql: runs SQL select query from specified table (PostgreSQL). 
+arguments: 7: DATABASE, STRING (table name), ARRAY (empty: all columns), ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)]), ARRAY (of STRING, order by), NUMBER (integer, offset), and NUMBER (integer, fetch)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_SELECT_POSTGRESQL_
+[documentation string] [db_util] function: db_select_postgresql_: [query] runs SQL select query from specified table (PostgreSQL). 
+arguments: 7: DATABASE, STRING (table name), ARRAY (empty: all columns), ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)]), ARRAY (of STRING, order by), NUMBER (integer, offset), and NUMBER (integer, fetch)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_UPDATE
+[documentation string] [db_util] function: db_update: runs SQL update query on specified table. 
+arguments: 4: DATABASE, STRING (table name), ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)]), and HASH (new value, key: column, value: value)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: DB_UPDATE_
+[documentation string] [db_util] function: db_update_: [query] runs SQL update query on specified table. 
+arguments: 4: DATABASE, STRING (table name), ARRAY (where clause, [expression (STRING), value, and/or/empty (STRING)]), and HASH (new value, key: column, value: value)
+return value: ARRAY or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: db_util: QUERY_RESULT
+[documentation string] [db_util] function: query_result: returns query result from ARRAY. 
+arguments: 1: ARRAY (query result)
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: json: JSON_PARSE
+[documentation string] [json] function: json_parse: returns ARRAY, BOOLEAN, HASH, NULL, NUMBER, STRING from JSON STRING.
+arguments: 1: STRING (JSON) 
+return value: ARRAY, BOOLEAN, HASH, NULL, NUMBER, STRING or empty STRING (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: json: JSON_PARSE_
+[documentation string] [json] function: json_parse_: returns ARRAY, BOOLEAN, HASH, NULL, NUMBER, STRING from JSON STRING.
+arguments: 2: STRING (JSON) and NUMBER (mode)
+return value: ARRAY, BOOLEAN, HASH, NULL, NUMBER, STRING or empty STRING (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: json: JSON_STRING
+[documentation string] [json] function: json_string: returns JSON STRING.
+arguments: 1: <any type>
+return value: STRING
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: mail_s: MAIL_S_SEND
+[documentation string] [mail_s] function: mail_s_send: sends emails using the Twilio SendGrid Email API (plain text, no attachments).
+Note: from (required) / reply_to (optional), one of:
+- ARRAY (of STRING [email, name])
+- ARRAY ([], optional reply_to)
+Note: to (required) / cc (optional) / bcc (optional), one of:
+- single address: STRING (email)
+- single address with name: ARRAY (of STRING [email, name])
+- multiple addresses with name: ARRAY of ARRAY (of STRING [email, name])
+arguments: 8: STRING (API key), ARRAY (from), ARRAY (reply_to), STRING/ARRAY (to), STRING/ARRAY (cc), STRING/ARRAY (bcc), STRING (subject), STRING (content)
+return value: ARRAY of STRING [status (OK or ERROR), value (X-Message-Id or error category), detail, custom_email_id]
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: mail_s: MAIL_S_SEND_
+[documentation string] [mail_s] function: mail_s_send_: sends emails using the Twilio SendGrid Email API.
+Note: for simpler function, please use mail_s_simple
+Note: from (required) / reply_to (optional), one of:
+- ARRAY (of STRING [email, name])
+- ARRAY ([], optional reply_to)
+Note: to (required) / cc (optional) / bcc (optional), one of:
+- single address: STRING (email)
+- single address with name: ARRAY (of STRING [email, name])
+- multiple addresses with name: ARRAY of ARRAY (of STRING [email, name])
+Note: attachment (optional) (ARRAY of HASH) 
+- no attachment: []
+- one or more attachments: [{}, ...]
+- required HASH keys/values:
+  - filename: STRING (filename)
+  - content: STRING (Base64-encoded, built-in functions available)
+- optional HASH keys/values:
+  - type: STRING (MIME type)
+  - disposition: STRING, one of [attachment, inline]
+arguments: 10: STRING (API key), ARRAY (from), ARRAY (reply_to), STRING/ARRAY (to), STRING/ARRAY (cc), STRING/ARRAY (bcc), STRING (subject), STRING (content), BOOLEAN (is HTML), ARRAY (attachment)
+return value: ARRAY of STRING [status (OK or ERROR), value (X-Message-Id or error category), detail, custom_email_id]
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: mail_s: MAIL_S_SEND_ATTACH
+[documentation string] [mail_s] function: mail_s_send_attach: sends emails using the Twilio SendGrid Email API (plain text, with attachments).
+Note: from (required) / reply_to (optional), one of:
+- ARRAY (of STRING [email, name])
+- ARRAY ([], optional reply_to)
+Note: to (required) / cc (optional) / bcc (optional), one of:
+- single address: STRING (email)
+- single address with name: ARRAY (of STRING [email, name])
+- multiple addresses with name: ARRAY of ARRAY (of STRING [email, name])
+Note: attachment (optional) (ARRAY of HASH) 
+- no attachment: []
+- one or more attachments: [{}, ...]
+- required HASH keys/values:
+  - filename: STRING (filename)
+  - content: STRING (Base64-encoded, built-in functions available)
+- optional HASH keys/values:
+  - type: STRING (MIME type)
+  - disposition: STRING, one of [attachment, inline]
+arguments: 9: STRING (API key), ARRAY (from), ARRAY (reply_to), STRING/ARRAY (to), STRING/ARRAY (cc), STRING/ARRAY (bcc), STRING (subject), STRING (content), ARRAY (attachment)
+return value: ARRAY of STRING [status (OK or ERROR), value (X-Message-Id or error category), detail, custom_email_id]
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: mail_s: MAIL_S_SEND_HTML
+[documentation string] [mail_s] function: mail_s_send_html: sends emails using the Twilio SendGrid Email API (HTML, no attachments).
+Note: from (required) / reply_to (optional), one of:
+- ARRAY (of STRING [email, name])
+- ARRAY ([], optional reply_to)
+Note: to (required) / cc (optional) / bcc (optional), one of:
+- single address: STRING (email)
+- single address with name: ARRAY (of STRING [email, name])
+- multiple addresses with name: ARRAY of ARRAY (of STRING [email, name])
+arguments: 8: STRING (API key), ARRAY (from), ARRAY (reply_to), STRING/ARRAY (to), STRING/ARRAY (cc), STRING/ARRAY (bcc), STRING (subject), STRING (content)
+return value: ARRAY of STRING [status (OK or ERROR), value (X-Message-Id or error category), detail, custom_email_id]
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: mail_s: MAIL_S_SEND_HTML_ATTACH
+[documentation string] [mail_s] function: mail_s_send_html_attach: sends emails using the Twilio SendGrid Email API (HTML, with attachments).
+Note: from (required) / reply_to (optional), one of:
+- ARRAY (of STRING [email, name])
+- ARRAY ([], optional reply_to)
+Note: to (required) / cc (optional) / bcc (optional), one of:
+- single address: STRING (email)
+- single address with name: ARRAY (of STRING [email, name])
+- multiple addresses with name: ARRAY of ARRAY (of STRING [email, name])
+Note: attachment (optional) (ARRAY of HASH) 
+- no attachment: []
+- one or more attachments: [{}, ...]
+- required HASH keys/values:
+  - filename: STRING (filename)
+  - content: STRING (Base64-encoded, built-in functions available)
+- optional HASH keys/values:
+  - type: STRING (MIME type)
+  - disposition: STRING, one of [attachment, inline]
+arguments: 9: STRING (API key), ARRAY (from), ARRAY (reply_to), STRING/ARRAY (to), STRING/ARRAY (cc), STRING/ARRAY (bcc), STRING (subject), STRING (content), ARRAY (attachment)
+return value: ARRAY of STRING [status (OK or ERROR), value (X-Message-Id or error category), detail, custom_email_id]
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: mail_s: MAIL_S_SIMPLE
+[documentation string] [mail_s] function: mail_s_simple : sends emails using the Twilio SendGrid Email API (simple function).
+Note: from (required): ARRAY (of STRING [email, name])
+Note: to (required), one of:
+- single address: STRING (email)
+- single address with name: ARRAY (of STRING [email, name])
+- multiple addresses with name: ARRAY of ARRAY (of STRING [email, name])
+arguments: 5: STRING (API key), ARRAY (from), STRING/ARRAY (to), STRING (subject), STRING (content)
+return value: ARRAY of STRING [status (OK or ERROR), value (X-Message-Id or error category), detail, custom_email_id]
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: ADD_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: add_rect_array_of: adds two Rectangular ARRAYs of particular type.
+arguments: 3: ARRAY, ARRAY, and STRING
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: ADD_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: add_rect_array_of_number: adds two Rectangular ARRAYs of NUMBER.
+arguments: 2: ARRAY and ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: CROSS_PRODUCT_3D_RECT_ARRAY_COLUMN_OF
+[documentation string] [rect_array_util] function: cross_product_3d_rect_array_column_of: returns cross product (3D) of two column Rectangular ARRAYs of particular type.
+arguments: 3: ARRAY, ARRAY, and STRING
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: CROSS_PRODUCT_3D_RECT_ARRAY_COLUMN_OF_NUMBER
+[documentation string] [rect_array_util] function: cross_product_3d_rect_array_column_of_number: returns cross product (3D) of two column Rectangular ARRAYs of NUMBER.
+arguments: 2: ARRAY and ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: CROSS_PRODUCT_3D_RECT_ARRAY_ROW_OF
+[documentation string] [rect_array_util] function: cross_product_3d_rect_array_row_of: returns cross product (3D) of two row Rectangular ARRAYs of particular type.
+arguments: 3: ARRAY, ARRAY, and STRING
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: CROSS_PRODUCT_3D_RECT_ARRAY_ROW_OF_NUMBER
+[documentation string] [rect_array_util] function: cross_product_3d_rect_array_row_of_number: returns cross product (3D) of two row Rectangular ARRAYs of NUMBER.
+arguments: 2: ARRAY and ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: DETERMINANT_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: determinant_rect_array_of: returns the determinant of a square Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: <any> or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: DETERMINANT_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: determinant_rect_array_of_number: returns the determinant of a square Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: INVERSE_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: inverse_rect_array_of: returns the inverse of a square Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: ARRAY, BOOLEAN (false, if determinant=0) or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: INVERSE_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: inverse_rect_array_of_number: returns the inverse of a square Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: ARRAY, BOOLEAN (false, if determinant=0) or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_CONSTANT_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: is_constant_rect_array_of: returns whether a Rectangular ARRAY is a constant square Rectangular ARRAY of particular type.
+arguments: 3: ARRAY, STRING, and <any>
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_CONSTANT_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: is_constant_rect_array_of_number: returns whether a Rectangular ARRAY is a constant square Rectangular ARRAY of NUMBER.
+arguments: 2: ARRAY and NUMBER
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_DIAGONAL_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: is_diagonal_rect_array_of: returns whether a Rectangular ARRAY is a diagonal square Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_DIAGONAL_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: is_diagonal_rect_array_of_number: returns whether a Rectangular ARRAY is a diagonal square Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_IDENTITY_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: is_identity_rect_array_of_number: returns whether a Rectangular ARRAY is an identity square Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_LOWER_TRIANGULAR_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: is_lower_triangular_rect_array_of: returns whether a Rectangular ARRAY is a lower triangular square Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_LOWER_TRIANGULAR_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: is_lower_triangular_rect_array_of_number: returns whether a Rectangular ARRAY is a lower triangular square Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_RECT_ARRAY_COLUMN_OF
+[documentation string] [rect_array_util] function: is_rect_array_column_of: returns whether a Rectangular ARRAY is a column Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_RECT_ARRAY_COLUMN_OF_NUMBER
+[documentation string] [rect_array_util] function: is_rect_array_column_of_number: returns whether a Rectangular ARRAY is a column Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_RECT_ARRAY_ROW_OF
+[documentation string] [rect_array_util] function: is_rect_array_row_of: returns whether a Rectangular ARRAY is a row Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_RECT_ARRAY_ROW_OF_NUMBER
+[documentation string] [rect_array_util] function: is_rect_array_row_of_number: returns whether a Rectangular ARRAY is a row Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_SQUARE_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: is_square_rect_array_of: returns whether a Rectangular ARRAY is a square Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_SQUARE_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: is_square_rect_array_of_number: returns whether a Rectangular ARRAY is a square Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_SYMMETRIC_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: is_symmetric_rect_array_of: returns whether a Rectangular ARRAY is a symmetric square Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_SYMMETRIC_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: is_symmetric_rect_array_of_number: returns whether a Rectangular ARRAY is a symmetric square Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_UPPER_TRIANGULAR_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: is_upper_triangular_rect_array_of: returns whether a Rectangular ARRAY is an upper triangular square Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_UPPER_TRIANGULAR_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: is_upper_triangular_rect_array_of_number: returns whether a Rectangular ARRAY is an upper triangular square Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_ZERO_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: is_zero_rect_array_of: returns whether a Rectangular ARRAY is a zero Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: IS_ZERO_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: is_zero_rect_array_of_number: returns whether a Rectangular ARRAY is a zero Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: MINOR_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: minor_rect_array_of: returns the minor of a square Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: MINOR_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: minor_rect_array_of_number: returns the minor of a square Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: MUL_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: mul_rect_array_of: multiplies Rectangular ARRAY by another Rectangular ARRAY of particular type.
+arguments: 3: ARRAY, ARRAY, and STRING
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: MUL_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: mul_rect_array_of_number: multiplies Rectangular ARRAY by another Rectangular ARRAY of NUMBER.
+arguments: 2: ARRAY and ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: MUL_SCALAR_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: mul_scalar_rect_array_of: multiplies (scalar) a value by a Rectangular ARRAY of particular type.
+arguments: 3: <any>, ARRAY, and STRING
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: MUL_SCALAR_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: mul_scalar_rect_array_of_number: multiplies (scalar) a value by a Rectangular ARRAY of NUMBER.
+arguments: 2: NUMBER and ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: RECT_ARRAY_NOT_ROW_COL
+[documentation string] [rect_array_util] function: rect_array_not_row_col: returns a Rectangular ARRAY from another Rectangular ARRAY (values not in row and column).
+arguments: 3: ARRAY, NUMBER, and NUMBER
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: SUB_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: sub_rect_array_of: subtracts Rectangular ARRAY from another Rectangular ARRAY of particular type.
+arguments: 3: ARRAY, ARRAY, and STRING
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: SUB_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: sub_rect_array_of_number: subtracts Rectangular ARRAY from another Rectangular ARRAY of NUMBER.
+arguments: 2: ARRAY and ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: TRACE_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: trace_rect_array_of: returns trace of a square Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: <any> or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: TRACE_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: trace_rect_array_of_number: returns trace of a square Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: TRANSPOSE_RECT_ARRAY_OF
+[documentation string] [rect_array_util] function: transpose_rect_array_of: transposes a Rectangular ARRAY of particular type.
+arguments: 2: ARRAY and STRING
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: rect_array_util: TRANSPOSE_RECT_ARRAY_OF_NUMBER
+[documentation string] [rect_array_util] function: transpose_rect_array_of_number: transposes a Rectangular ARRAY of NUMBER.
+arguments: 1: ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: ARRAY_COPY
+[documentation string] [util] function: array_copy: copies an ARRAY.
+arguments: 1: ARRAY
+return value: ARRAY
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: ARRAY_DIFF
+[documentation string] [util] function: array_diff: returns the difference of two ARRAYs.
+arguments: 2: ARRAY and ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: BINOMIAL_COEFFICIENT
+[documentation string] [util] function: binomial_coefficient: returns binomial coefficient.
+arguments: 2: NUMBER (total, integer >= 0) and NUMBER (choice, integer >= 0, <= total)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: BINOMIAL_DISTRIBUTION
+[documentation string] [util] function: binomial_distribution: returns probability (binomial).
+arguments: 3: NUMBER (total), NUMBER (choice), and NUMBER (probability)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: CREATE_RELATION_FROM_ARRAY
+[documentation string] [set_util] function: create_relation_from_array: creates a relation (ARRAY) from ARRAY.
+arguments: 1: ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: CREATE_SET_FROM_ARRAY
+[documentation string] [set_util] function: create_set_from_array: creates a set (ARRAY) from ARRAY.
+arguments: 1: ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: GEOMETRIC_DISTRIBUTION_FAILURE
+[documentation string] [util] function: geometric_distribution_failure: returns probability (geometric, failure).
+arguments: 2: NUMBER (trial, integer >= 0) and NUMBER (probability, failure)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: GEOMETRIC_DISTRIBUTION_SUCCESS
+[documentation string] [util] function: geometric_distribution_success: returns probability (geometric, success).
+arguments: 2: NUMBER (trial, integer > 0) and NUMBER (probability, success)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: GET_RELATION_PART
+[documentation string] [set_util] function: get_relation_part: returns parts of relation, based on index.
+arguments: 3: ARRAY, <any>, and NUMBER (0, 1)
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: HASH_COPY
+[documentation string] [util] function: hash_copy: copies a HASH.
+arguments: 1: HASH
+return value: HASH
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: INVERSE_BIJECTIVE_FUNCTION_SET
+[documentation string] [set_util] function: inverse_bijective_function_set: returns inverse of a bijective function from a specified set to the other set.
+arguments: 4: ARRAY, ARRAY, ARRAY, and BOOLEAN (partial function: true or false)
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_ANTISYMMETRIC_RELATION_SET
+[documentation string] [set_util] function: is_antisymmetric_relation_set: returns whether a relation is an antisymmetric relation on a specified set.
+arguments: 2: ARRAY and ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_BIJECTIVE_FUNCTION_SET
+[documentation string] [set_util] function: is_bijective_function_set: returns whether a function is a bijective function from a specified set to the other set.
+arguments: 4: ARRAY, ARRAY, ARRAY, and BOOLEAN (partial function: true or false)
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_FUNCTION_SET
+[documentation string] [set_util] function: is_function_set: returns whether a function is a function from a specified set to the other set.
+arguments: 4: ARRAY, ARRAY, ARRAY, and BOOLEAN (partial function: true or false)
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_INJECTIVE_FUNCTION_SET
+[documentation string] [set_util] function: is_injective_function_set: returns whether a function is an injective function from a specified set to the other set.
+arguments: 4: ARRAY, ARRAY, ARRAY, and BOOLEAN (partial function: true or false)
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_REFLEXIVE_RELATION_SET
+[documentation string] [set_util] function: is_reflexive_relation_set: returns whether a relation is a reflexive relation on a specified set.
+arguments: 2: ARRAY and ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_RELATION
+[documentation string] [set_util] function: is_relation: returns whether an ARRAY is a relation.
+arguments: 1: ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_RELATION_SET
+[documentation string] [set_util] function: is_relation_set: returns whether a relation is a relation from a specified set to the other set.
+arguments: 3: ARRAY, ARRAY, and ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_SAME_SET
+[documentation string] [set_util] function: is_same_set: returns whether two sets are the same.
+arguments: 2: ARRAY and ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_SUB_SET
+[documentation string] [set_util] function: is_sub_set: returns whether a set is a subset of another set.
+arguments: 2: ARRAY and ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_SURJECTIVE_FUNCTION_SET
+[documentation string] [set_util] function: is_surjective_function_set: returns whether a function is a surjective function from a specified set to the other set.
+arguments: 4: ARRAY, ARRAY, ARRAY, and BOOLEAN (partial function: true or false)
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_SYMMETRIC_RELATION_SET
+[documentation string] [set_util] function: is_symmetric_relation_set: returns whether a relation is a symmetric relation on a specified set.
+arguments: 2: ARRAY and ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: IS_TRANSITIVE_RELATION_SET
+[documentation string] [set_util] function: is_transitive_relation_set: returns whether a relation is a transitive relation on a specified set.
+arguments: 2: ARRAY and ARRAY
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: MEAN
+[documentation string] [util] function: mean: returns the mean of an ARRAY.
+arguments: 1: ARRAY (of NUMBER)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: MEDIAN
+[documentation string] [util] function: median: returns the median of an ARRAY.
+arguments: 1: ARRAY (of NUMBER)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: MODE
+[documentation string] [util] function: mode: returns the mode of an ARRAY.
+arguments: 1: ARRAY (of NUMBER)
+return value: ARRAY ([mode, frequency]) or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: NUMBER_GROUP_C_P
+[documentation string] [util] function: number_group_c_p: returns STRING representation of NUMBER, grouped by separator characters (grouping/thousands separator: comma and decimal sign: period). 
+arguments: 1: NUMBER
+return value: STRING (empty=error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: NUMBER_GROUP_P_C
+[documentation string] [util] function: number_group_p_c: returns STRING representation of NUMBER, grouped by separator characters (grouping/thousands separator: period and decimal sign: comma). 
+arguments: 1: NUMBER
+return value: STRING (empty=error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: NUMBER_GROUP_S_C
+[documentation string] [util] function: number_group_s_c: returns STRING representation of NUMBER, grouped by separator characters (grouping/thousands separator: space and decimal sign: comma). 
+arguments: 1: NUMBER
+return value: STRING (empty=error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: NUMBER_GROUP_S_P
+[documentation string] [util] function: number_group_s_p: returns STRING representation of NUMBER, grouped by separator characters (grouping/thousands separator: space and decimal sign: period). 
+arguments: 1: NUMBER
+return value: STRING (empty=error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: POISSON_DISTRIBUTION
+[documentation string] [util] function: poisson_distribution: returns probability (Poisson).
+arguments: 2: NUMBER (occurrence, integer >= 0) and NUMBER (event, >= 0)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: RANGE_
+[documentation string] [util] function: range_: returns the range of an ARRAY.
+arguments: 1: ARRAY (of NUMBER)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: REPLACE_ARRAY
+[documentation string] [util] function: replace_array: replaces each substring of a string with another string, as defined in an ARRAY of [substring, replacement]. 
+arguments: 2: STRING and ARRAY
+return value: STRING or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: REPLACE_HASH
+[documentation string] [util] function: replace_hash: replaces each substring of a string with another string, as defined in a HASH (key: substring, value: replacement). 
+arguments: 2: STRING and HASH
+return value: STRING or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: SET_DIFF
+[documentation string] [set_util] function: set_diff: returns the difference of two sets.
+arguments: 2: ARRAY and ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: SET_INTERSECTION
+[documentation string] [set_util] function: set_intersection: returns the intersection of two sets.
+arguments: 2: ARRAY and ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: SET_POWER
+[documentation string] [set_util] function: set_power: returns the power set of a specified set.
+arguments: 1: ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: SET_PRODUCT
+[documentation string] [set_util] function: set_product: returns the product of two sets.
+arguments: 2: ARRAY and ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: SET_UNION
+[documentation string] [set_util] function: set_union: returns the union of two sets.
+arguments: 2: ARRAY and ARRAY
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: SIMPLE_FILE_DECRYPT
+[documentation string] [util] function: simple_file_decrypt: decrypts a file.
+arguments: 3: STRING (path, input file), STRING (key), and STRING (path, output file)
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: SIMPLE_FILE_ENCRYPT
+[documentation string] [util] function: simple_file_encrypt: encrypts a file.
+arguments: 3: STRING (path, input file), STRING (key), and STRING (path, output file)
+return value: BOOLEAN or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: SIMPLE_STRING_DECRYPT
+[documentation string] [util] function: simple_string_decrypt: decrypts a STRING.
+arguments: 2: STRING (string) and STRING (key)
+return value: STRING or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: SIMPLE_STRING_ENCRYPT
+[documentation string] [util] function: simple_string_encrypt: encrypts a STRING.
+arguments: 2: STRING (string) and STRING (key)
+return value: STRING or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: SORT_RECT_ARRAY_OF_NUMBER_BY_INDEX
+[documentation string] [util] function: sort_rect_array_of_number_by_index: sorts (in-place) a rectangular ARRAY of NUMBER, based on index.
+arguments: 2: ARRAY (rectangular ARRAY of NUMBER) and NUMBER (index)
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: STANDARD_DEVIATION
+[documentation string] [util] function: standard_deviation: returns the standard deviation of an ARRAY.
+arguments: 1: ARRAY (of NUMBER)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: STANDARD_DEVIATION_
+[documentation string] [util] function: standard_deviation: returns the standard deviation of an ARRAY.
+arguments: 2: ARRAY (of NUMBER) and BOOLEAN (is sample)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: STANDARD_DEVIATION_SAMPLE
+[documentation string] [util] function: standard_deviation: returns the standard deviation (sample) of an ARRAY.
+arguments: 1: ARRAY (of NUMBER)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: VARIANCE
+[documentation string] [util] function: variance: returns the variance of an ARRAY.
+arguments: 1: ARRAY (of NUMBER)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: VARIANCE_
+[documentation string] [util] function: variance_: returns the variance of an ARRAY.
+arguments: 2: ARRAY (of NUMBER) and BOOLEAN (is sample)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: VARIANCE_SAMPLE
+[documentation string] [util] function: variance: returns the variance (sample) of an ARRAY.
+arguments: 1: ARRAY (of NUMBER)
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: set_util: _NON_EMPTY_ARRAY_OF_NUMBER
+[documentation string] [util] function: _non_empty_array_of_number: returns NULL if argument is not a non-empty ARRAY of NUMBER, otherwise returns the argument.
+arguments: 1: <any>
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_calendar: CREATE_CALENDAR
+[documentation string] [ui_calendar] function: create_calendar: creates a calendar (grid).
+arguments: 3: NUMBER (year), NUMBER (month), HASH (data)
+keys (data, type: STRING):
+    format: STRING (date format, default: yyyy-MM-dd)
+    label: ARRAY of STRING (days, default: [Sun, Mon, Tue, Wed, Thu, Fri, Sat])
+    margin: ARRAY of NUMBER (button margins)
+    background: STRING (background color)
+    foreground: STRING (foreground color)
+    header_background: STRING (header background color)
+    header_foreground: STRING (header foreground color)
+    prev_background: STRING (prev month background color)
+    prev_foreground: STRING (prev month foreground color)
+    next_background: STRING (next month background color)
+    next_foreground: STRING (next month foreground color)
+    today_background: STRING (today background color)
+    today_foreground: STRING (today foreground color)
+    weekend_days: ARRAY of NUMBER (1=Sunday)
+    weekend_background: STRING (weekend background color)
+    weekend_foreground: STRING (weekend foreground color)
+    weekend_header_background: STRING (weekend header background color)
+    weekend_header_foreground: STRING (weekend header foreground color)
+    default_font: ARRAY (default font)
+    header_font: ARRAY (header font)
+    prev_font: ARRAY (prev month font)
+    next_font: ARRAY (next month font)
+    today_font: ARRAY (today font)
+    weekend_font: ARRAY (weekend font)
+    handler: FUNCTION or BUILTIN (handler, arguments: DATE, STRING (formatted DATE), NUMBER (1=Sunday))
+    prev_handler: FUNCTION or BUILTIN (prev month handler, arguments: DATE, STRING (formatted DATE), NUMBER (1=Sunday))
+    next_handler: FUNCTION or BUILTIN (next month handler, arguments: DATE, STRING (formatted DATE), NUMBER (1=Sunday))
+return value: COMPONENT (grid)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_calendar: CREATE_CALENDAR_BASIC
+[documentation string] [ui_calendar] function: create_calendar_basic: creates a calendar (grid), basic style.
+arguments: 2: NUMBER (year), NUMBER (month)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_calendar: CREATE_CALENDAR_BASIC_COMPACT
+[documentation string] [ui_calendar] function: create_calendar_basic_compact: creates a calendar (grid), basic style, compact buttons.
+arguments: 2: NUMBER (year), NUMBER (month)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_calendar: CREATE_CALENDAR_SIMPLE
+[documentation string] [ui_calendar] function: create_calendar_simple: creates a calendar (grid), simple style.
+arguments: 2: NUMBER (year), NUMBER (month)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_calendar: CREATE_CALENDAR_SIMPLE_COMPACT
+[documentation string] [ui_calendar] function: create_calendar_simple_compact: creates a calendar (grid), simple style, compact buttons.
+arguments: 2: NUMBER (year), NUMBER (month)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_calendar: CREATE_DATE_PICKER
+[documentation string] [ui_calendar] function: create_date_picker: creates a date picker (grid).
+arguments: 2: NUMBER (year), NUMBER (month)
+return value: ARRAY [COMPONENT (grid), COMPONENT (text), COMPONENT (button)]
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_calendar: CREATE_DATE_PICKER_
+[documentation string] [ui_calendar] function: create_date_picker_: creates a date picker (grid).
+arguments: 7: NUMBER (year), NUMBER (month), HASH (data), STRING (button label), STRING (button label (close)), NUMBER (integer, rows), BOOLEAN (modal)
+keys (data, type: STRING):
+    format: STRING (date format, default: yyyy-MM-dd)
+    label: ARRAY of STRING (days, default: [Sun, Mon, Tue, Wed, Thu, Fri, Sat])
+    margin: ARRAY of NUMBER (button margins)
+    background: STRING (background color)
+    foreground: STRING (foreground color)
+    header_background: STRING (header background color)
+    header_foreground: STRING (header foreground color)
+    prev_background: STRING (prev month background color)
+    prev_foreground: STRING (prev month foreground color)
+    next_background: STRING (next month background color)
+    next_foreground: STRING (next month foreground color)
+    today_background: STRING (today background color)
+    today_foreground: STRING (today foreground color)
+    weekend_days: ARRAY of NUMBER (1=Sunday)
+    weekend_background: STRING (weekend background color)
+    weekend_foreground: STRING (weekend foreground color)
+    weekend_header_background: STRING (weekend header background color)
+    weekend_header_foreground: STRING (weekend header foreground color)
+    default_font: ARRAY (default font)
+    header_font: ARRAY (header font)
+    prev_font: ARRAY (prev month font)
+    next_font: ARRAY (next month font)
+    today_font: ARRAY (today font)
+    weekend_font: ARRAY (weekend font)
+return value: ARRAY [COMPONENT (grid), COMPONENT (text), COMPONENT (button)]
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: CONFIG_FONT_SIZE
+[documentation string] [ui_util] function: config_font_size: sets font size of a COMPONENT.
+arguments: 2: COMPONENT and NUMBER
+return value: NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: CONFIG_FONT_SIZE_R
+[documentation string] [ui_util] function: config_font_size_r: sets font size (relative) of a COMPONENT.
+arguments: 2: COMPONENT and NUMBER
+return value: NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: POPUP_SHOW_PROGRESS
+[documentation string] [ui_util] function: popup_show_progress: shows progress popup (default).
+arguments:  
+return value: NUMBER (popup index, >= 0)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: POPUP_SHOW_PROGRESS_
+[documentation string] [ui_util] function: popup_show_progress_: shows progress popup.
+arguments: 3: NUMBER (width, percent), NUMBER (height, percent), and STRING (message). 
+return value: NUMBER (popup index, >= 0)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_ADD_FILL
+[documentation string] [ui_util] function: table_add_fill: adds rows (= column count) and fills a table (COMPONENT).
+arguments: 2: COMPONENT (table) and <any>
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_ADD_ROW_FILL
+[documentation string] [ui_util] function: table_add_row_fill: adds rows and fills a table (COMPONENT).
+arguments: 3: COMPONENT (table), NUMBER (rows), and <any>
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_FILL
+[documentation string] [ui_util] function: table_fill: fills a table (COMPONENT).
+arguments: 2: COMPONENT (table) and <any>
+return value: NUMBER or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_GET_ARRAY_
+[documentation string] [ui_util] function: table_get_array_: returns contents of a table (COMPONENT) as an ARRAY (skipping empty cells), with optional FUNCTION/BUILTIN.
+arguments: 2: COMPONENT (table) and FUNCTION/BUILTIN/NULL
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_GET_ARRAY_NUMBER
+[documentation string] [ui_util] function: table_get_array_number: returns contents of a table (COMPONENT) as an ARRAY of NUMBER (skipping empty cells).
+arguments: 1: COMPONENT (table)
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_GET_ARRAY_STRING
+[documentation string] [ui_util] function: table_get_array_string: returns contents of a table (COMPONENT) as an ARRAY of STRING (skipping empty cells).
+arguments: 1: COMPONENT (table)
+return value: ARRAY or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_RESET_COLORS
+[documentation string] [ui_util] function: table_reset_colors: resets the table (COMPONENT) foreground and background colors.
+arguments: 1: COMPONENT (table)
+return value: NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_ROW_BG_COLOR
+[documentation string] [ui_util] function: table_row_bg_color: sets the table (COMPONENT) row background color (and resets the foreground color).
+arguments: 3: COMPONENT (table), NUMBER (row, starting from 0), and STRING (color)
+return value: STRING or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_ROW_COLORS
+[documentation string] [ui_util] function: table_row_colors: sets the table (COMPONENT) row foreground and background colors.
+arguments: 4: COMPONENT (table), NUMBER (row, starting from 0), STRING (foreground color), and STRING (background color)
+return value: STRING or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_ROW_FG_COLOR
+[documentation string] [ui_util] function: table_row_fg_color: sets the table (COMPONENT) row foreground color (and resets the background color).
+arguments: 3: COMPONENT (table), NUMBER (row, starting from 0), and STRING (color)
+return value: STRING or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_TO_HTML
+[documentation string] [ui_util] function: table_to_html: returns HTML representation of a table (COMPONENT).
+arguments: 2: COMPONENT (table) and ARRAY (of NUMBER (integer), column width in percent)
+return value: STRING or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: TABLE_TO_TEXT
+[documentation string] [ui_util] function: table_to_text: returns text representation of a table (COMPONENT).
+arguments: 2: COMPONENT (table) and ARRAY (of NUMBER (integer), column width)
+return value: STRING or NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: THREAD_TIMER
+[documentation string] [ui_util] function: thread_timer: calls function in another thread, updates user interface (using timer, every 100 milliseconds).
+arguments: 4: FUNCTION (function to call, accepts an ARRAY [percent, message, data]), FUNCTION (function updating user interface: progress, accepts an ARRAY), FUNCTION (function updating user interface: done, accepts an ARRAY), and <any> (intrinsic lock). 
+return value: NUMBER (thread id) or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: ui_util: THREAD_TIMER_
+[documentation string] [ui_util] function: thread_timer_: calls function in another thread, updates user interface (using timer).
+arguments: 5: NUMBER (delay time, in milliseconds), FUNCTION (function to call, accepts an ARRAY [percent, message, data]), FUNCTION (function updating user interface: progress, accepts an ARRAY), FUNCTION (function updating user interface: done, accepts an ARRAY), and <any> (intrinsic lock). 
+return value: NUMBER (thread id) or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: HEADER_LOCATION
+[documentation string] [web] function: header_location: creates a Location header.
+arguments: 1: STRING (location)
+return value: HASH (empty HASH on error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: HEADER_SESSION
+[documentation string] [web] function: header_session: creates a Set-Cookie header (default, using default cookie name: session).
+arguments: 1: HASH (session data)
+return value: HASH (empty HASH on error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: HEADER_SESSION_
+[documentation string] [web] function: header_session_: creates a Set-Cookie header.
+arguments: 3: STRING (cookie name), ARRAY (parameter), and HASH (session data)
+return value: HASH (empty HASH on error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: HEADER_SESSION_DELETE
+[documentation string] [web] function: header_session_delete: deletes a cookie (creates a Set-Cookie header with Max-Age=0, using default cookie name: session).
+arguments: 1: HASH (session data)
+return value: HASH (empty HASH on error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: HEADER_SESSION_DELETE_
+[documentation string] [web] function: header_session_delete_: deletes a cookie (creates a Set-Cookie header with Max-Age=0).
+arguments: 3: STRING (cookie name), ARRAY (parameter), and HASH (session data)
+return value: HASH (empty HASH on error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: HEADER_SESSION_SECURE
+[documentation string] [web] function: header_session_secure: creates a Set-Cookie header (Secure, HttpOnly, using default cookie name: session).
+arguments: 1: HASH (session data)
+return value: HASH (empty HASH on error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: QUERY_STRING_ARRAY
+[documentation string] [web] function: query_string_array: returns URL-encoded query string from ARRAY (of ARRAY).
+arguments: 1: ARRAY (of [key, value] or [key])
+return value: STRING (empty: error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: QUERY_STRING_HASH
+[documentation string] [web] function: query_string_hash: returns URL-encoded query string from HASH.
+arguments: 1: HASH
+return value: STRING (empty: error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: REDIRECT_IF
+[documentation string] [web] function: redirect_if: redirects to the specified URL when the specified condition is met.
+arguments: 2: BOOLEAN (condition) and STRING (URL)
+return value: NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: REDIRECT_TO
+[documentation string] [web] function: redirect_to: redirects to the specified URL.
+arguments: 1: STRING (URL)
+return value: NULL
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: REQUEST_METHOD
+[documentation string] [web] function: request_method: returns request method.
+arguments: 
+return value: STRING (in uppercase) or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: SESSION_DB_DELETE
+[documentation string] [web] function: session_db_delete: deletes database-based session data (using default table (session; will be automatically created; fields: session_id char(128) not null primary key, contents clob / text, updated timestamp).
+arguments: 2: DATABASE and HASH (session data).
+return value: BOOLEAN or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: SESSION_DB_DELETE_
+[documentation string] [web] function: session_db_delete_: deletes database-based session data.
+arguments: 3: DATABASE, STRING (table name; will be automatically created; fields: session_id char(128) not null primary key, contents clob / text, updated timestamp), and HASH (session data).
+return value: BOOLEAN or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: SESSION_DB_GET
+[documentation string] [web] function: session_db_get: returns database-based session data (using default table (session; will be automatically created; fields: session_id char(128) not null primary key, contents clob / text, updated timestamp) and cookie name (session)).
+arguments: 1: DATABASE
+return value: HASH (empty HASH on error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: SESSION_DB_GET_
+[documentation string] [web] function: session_db_get_: returns database-based session data.
+arguments: 3: DATABASE, STRING (table name; will be automatically created; fields: session_id char(128) not null primary key, contents clob / text, updated timestamp), and STRING (cookie name)
+return value: HASH (empty HASH on error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: SESSION_DB_SET
+[documentation string] [web] function: session_db_set: updates database-based session data (using default table (session; will be automatically created; fields: session_id char(128) not null primary key, contents clob / text, updated timestamp).
+arguments: 2: DATABASE and HASH (session data).
+return value: BOOLEAN or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: SESSION_DB_SET_
+[documentation string] [web] function: session_db_set_: updates database-based session data.
+arguments: 3: DATABASE, STRING (table name; will be automatically created; fields: session_id char(128) not null primary key, contents clob / text, updated timestamp), and HASH (session data).
+return value: BOOLEAN or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: SESSION_FILE_DELETE
+[documentation string] [web] function: session_file_delete: deletes file-based session data.
+arguments: 2: STRING (directory) and HASH (session data)
+return value: BOOLEAN (delete function) or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: SESSION_FILE_GET
+[documentation string] [web] function: session_file_get: returns file-based session data (using default cookie name: session).
+arguments: 1: STRING (directory)
+return value: HASH (empty HASH on error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: SESSION_FILE_GET_
+[documentation string] [web] function: session_file_get_: returns file-based session data.
+arguments: 2: STRING (directory) and STRING (cookie name)
+return value: HASH (empty HASH on error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: SESSION_FILE_SET
+[documentation string] [web] function: session_file_set: updates file-based session data.
+arguments: 2: STRING (directory) and HASH (session data)
+return value: BOOLEAN (write function) or NULL (error)
+------------------------------------------------------------
+BUILT-IN FUNCTION IN MODULE: web: SESSION_NEW
+[documentation string] [web] function: session_new: creates new session data.
+arguments: 
+return value: HASH (empty HASH on error)
+------------------------------------------------------------
