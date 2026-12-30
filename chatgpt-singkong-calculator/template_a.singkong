@@ -1,0 +1,22 @@
+reset()
+
+var t = component("text", "")
+
+var b = component("button", "Halo")
+
+var v = [""]
+event(b, fn() {
+    set(v, 0, get(t, "contents"))
+    message(template("Halo, $v[0]$"))
+})
+
+var g = component("grid", "")
+
+grid_add(g, t, 0, 0, 1, 1, 1, 1, 1, 0)
+grid_add(g, b, 1, 0, 1, 1, 0, 1, 1, 0)
+
+size(400, 200)
+
+add(g)
+
+show()
